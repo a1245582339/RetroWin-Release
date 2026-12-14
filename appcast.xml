@@ -6,10 +6,10 @@
         <description>Most recent changes with links to updates.</description>
         <language>en</language>
         <item>
-            <title>Version 1.4.21</title>
-            <sparkle:version>1.4.21</sparkle:version>
-            <sparkle:shortVersionString>1.4.21</sparkle:shortVersionString>
-            <pubDate>Fri, 11 Dec 2026 04:06:31 +0000</pubDate>
+            <title>Version 1.4.22</title>
+            <sparkle:version>1.4.22</sparkle:version>
+            <sparkle:shortVersionString>1.4.22</sparkle:shortVersionString>
+            <pubDate>Mon, 14 Dec 2026 10:49:03 +0000</pubDate>
             <description><![CDATA[
 <style>
 body { font-family: -apple-system, BlinkMacSystemFont, sans-serif; font-size: 13px; padding: 8px; }
@@ -19,7 +19,7 @@ body { font-family: -apple-system, BlinkMacSystemFont, sans-serif; font-size: 13
 .steps { padding-left: 18px; }
 .steps li { margin: 3px 0; }
 </style>
-<p><b>v1.4.21</b></p>
+<p><b>v1.4.22</b></p>
 <ul>
   <li>Keep manual taskbar order for expanded windows (such as multiple Chrome windows) when window titles or active tabs change.</li>
 </ul>
@@ -28,9 +28,9 @@ body { font-family: -apple-system, BlinkMacSystemFont, sans-serif; font-size: 13
   <p>Builds use a stable code signature. If merge-windows / title display stop working after this update: System Settings → Privacy &amp; Security → Accessibility → select RetroWin → <b>−</b>, relaunch, and Allow again. Later updates with the same signature should keep the grant.</p>
 </div>
 ]]></description>
-            <enclosure url="https://github.com/a1245582339/RetroWin-Release/releases/download/v1.4.21/RetroWin-1.4.21.zip"
-                       sparkle:edSignature="+9wXrwibR71/zIaZtPhzkLN6U1ofi88M5Tn0In9QSKPe0xivwjv1lWi4IxTrH5hMVJmAfPyE2VTxdZPQiY6gDA=="
-                       length="11821365"
+            <enclosure url="https://github.com/a1245582339/RetroWin-Release/releases/download/v1.4.22/RetroWin-1.4.22.zip"
+                       sparkle:edSignature="rn1uWmjM8unLIYmZuVLyoXRAtspwAzvMp5tCp0lLXPB4cPYfU/H7o7uA2Kzl26WiDy+3+3em2TtsQree3sCIAA=="
+                       length="11839213"
                        type="application/octet-stream"/>
         </item>
     </channel>
