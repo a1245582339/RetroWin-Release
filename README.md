@@ -181,10 +181,6 @@ A: RetroWin requires **macOS 15.0 (Sequoia) or later** (including **macOS 26 Tah
 <table>
   <tr>
     <td align="center">
-      <img src="https://github.com/a1245582339/picx-images-hosting/raw/master/feishu.3yez72bz49.webp" alt="RetroWin Feishu community group QR code" width="200" /><br/>
-      <b>Feishu Group</b>
-    </td>
-    <td align="center">
       <img src="https://github.com/a1245582339/picx-images-hosting/raw/master/wechat-qrcode.et1h9a0ox.webp" alt="RetroWin WeChat customer support QR code" width="200" /><br/>
       <b>WeChat</b>
     </td>

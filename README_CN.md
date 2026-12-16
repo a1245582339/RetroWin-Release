@@ -181,10 +181,6 @@ A： RetroWin 需要 **macOS 15.0（Sequoia）或更高版本**（支持 **macOS
 <table>
   <tr>
     <td align="center">
-      <img src="https://github.com/a1245582339/picx-images-hosting/raw/master/feishu.3yez72bz49.webp" alt="RetroWin 飞书交流群二维码" width="200" /><br/>
-      <b>飞书交流群</b>
-    </td>
-    <td align="center">
       <img src="https://github.com/a1245582339/picx-images-hosting/raw/master/wechat-qrcode.et1h9a0ox.webp" alt="RetroWin 客服微信二维码" width="200" /><br/>
       <b>客服微信</b>
     </td>
