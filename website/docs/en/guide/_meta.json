@@ -6,13 +6,13 @@
   },
   {
     "type": "file",
-    "name": "screenshots",
-    "label": "Screenshots"
+    "name": "comparison",
+    "label": "Compare vs Dock & uBar"
   },
   {
     "type": "file",
-    "name": "wallpapers",
-    "label": "Wallpapers"
+    "name": "screenshots",
+    "label": "Screenshots & Themes"
   },
   {
     "type": "file",
@@ -22,12 +22,22 @@
   {
     "type": "file",
     "name": "pricing",
-    "label": "Pricing"
+    "label": "Pricing & License"
+  },
+  {
+    "type": "file",
+    "name": "changelog",
+    "label": "Changelog"
   },
   {
     "type": "file",
     "name": "faq",
     "label": "FAQ"
+  },
+  {
+    "type": "file",
+    "name": "wallpapers",
+    "label": "Classic Wallpapers"
   },
   {
     "type": "file",

@@ -8,6 +8,11 @@
     "/llms-full.txt",
     "/zh/llms.txt",
     "/zh/llms-full.txt",
+    "/favicon.ico",
+    "/apple-touch-icon.png",
+    "/icon-512.png",
+    "/og-card.png",
+    "/d84a91f3c62e4b70a51e9c0384f27d6b.txt",
     "/static/*"
   ]
 }

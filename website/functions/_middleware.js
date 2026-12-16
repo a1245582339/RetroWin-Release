@@ -1,3 +1,4 @@
+const CANONICAL_HOST = 'retrowin.de5.net';
 const STATIC_PREFIXES = ['/static/', '/assets/'];
 const PASSTHROUGH_EXTENSIONS = new Set([
   '.md',
@@ -18,6 +19,13 @@ const PASSTHROUGH_EXTENSIONS = new Set([
   '.woff',
   '.woff2',
 ]);
+
+function isPagesDevHost(hostname) {
+  return (
+    hostname === 'retrowin-site.pages.dev' ||
+    hostname.endsWith('.retrowin-site.pages.dev')
+  );
+}
 
 function wantsMarkdown(accept) {
   return typeof accept === 'string' && accept.includes('text/markdown');
@@ -44,15 +52,20 @@ export async function onRequest(context) {
   const url = new URL(request.url);
   const { pathname } = url;
 
-  if (url.hostname === 'retrowin-site.pages.dev') {
-    url.hostname = 'retrowin.de5.net';
-    return Response.redirect(url.toString(), 301);
+  if (isPagesDevHost(url.hostname)) {
+    url.protocol = 'https:';
+    url.hostname = CANONICAL_HOST;
+    return new Response(null, {
+      status: 301,
+      headers: {
+        Location: url.toString(),
+        'X-Robots-Tag': 'noindex',
+        'Cache-Control': 'public, max-age=3600',
+      },
+    });
   }
 
-  if (
-    request.method !== 'GET' &&
-    request.method !== 'HEAD'
-  ) {
+  if (request.method !== 'GET' && request.method !== 'HEAD') {
     return next();
   }
 

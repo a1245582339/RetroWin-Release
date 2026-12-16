@@ -1,17 +1,21 @@
 import { defineConfig } from '@rspress/core';
 import path from 'path';
 import {
+  APPLE_TOUCH_ICON,
+  FAVICON_ICO,
+  GITHUB_RELEASES_URL,
+  GITHUB_RELEASE_REPO,
   OG_IMAGE,
   SITE_ICON,
   SITE_URL,
+  VERSION_META,
   absoluteUrl,
+  entityGraphJsonLd,
   faqJsonLd,
   isZhRoute,
-  softwareJsonLd,
+  keywordsForRoute,
   toEnPath,
   toZhPath,
-  websiteJsonLd,
-  keywordsForRoute,
 } from './seo';
 
 const SITE_ORIGIN = SITE_URL;
@@ -20,8 +24,8 @@ export default defineConfig({
   root: 'docs',
   title: 'RetroWin',
   description:
-    'RetroWin brings the nostalgic Windows 98/XP/7/8.1/10/11 taskbar experience to your Mac. Customize your desktop with retro aesthetics and vintage functionality.',
-  icon: SITE_ICON,
+    'RetroWin brings the classic Windows 98, XP, 7, 8.1, 10, and 11 taskbar, Start menu, hover window previews, and system tray to macOS.',
+  icon: FAVICON_ICO,
   logo: SITE_ICON,
   lang: 'en',
   siteOrigin: SITE_ORIGIN,
@@ -29,29 +33,31 @@ export default defineConfig({
     llmsTxt: ({ description, sections, lang }) => {
       const isZh = lang === 'zh';
       const siteTitle = isZh
-        ? 'RetroWin - 在 macOS 上重现经典 Windows 任务栏'
-        : 'RetroWin - Classic Windows Taskbar Experience for macOS';
+        ? 'RetroWin - 在 macOS 上重现经典 Windows 任务栏与窗口管理'
+        : 'RetroWin - Classic Windows Taskbar & Window Manager for macOS';
       const siteDescription = isZh
-        ? 'RetroWin 将经典的 Windows 98/XP/7/8.1/10/11 任务栏体验带到 Mac，用复古美学和怀旧功能自定义你的桌面。'
+        ? 'RetroWin 是基于 Swift 与 AppKit 开发的原生 macOS 桌面任务栏应用（非虚拟机或 Windows 模拟器），在 Mac 上还原 Windows 98/XP/7/8.1/10/11 任务栏、开始菜单、跳转列表、单窗口独立按钮与悬浮预览。'
         : description ||
-          'RetroWin brings the nostalgic Windows 98/XP/7/8.1/10/11 taskbar experience to your Mac. Customize your desktop with retro aesthetics and vintage functionality.';
+          'RetroWin is a native Swift/AppKit macOS taskbar utility (not a VM or Windows emulator) that recreates the Windows 98, XP, 7, 8.1, 10, and 11 taskbar, Start menu, Jump Lists, uncombined window buttons, and hover previews.';
       const overview = isZh
-        ? `RetroWin 是一款 macOS 应用，用像素级复古 UI 重现 Windows 98、Windows XP、Windows 7、Windows 8.1、Windows 10 和 Windows 11 任务栏。
+        ? `RetroWin 让习惯 Windows 窗口切换逻辑的用户或复古桌面爱好者在 Mac 上获得完整的 Windows 98、Windows XP、Windows 7、Windows 8.1、Windows 10 和 Windows 11 任务栏体验，与 macOS 原生程序坞（Dock）独立无侵入共存。
 
-## 核心信息
-- 系统要求：macOS 15.0（Sequoia）或更高版本，支持 Apple Silicon 和 Intel。
-- 免费版：多主题、窗口追踪、开始菜单、系统托盘、多语言。
-- Pro 版（¥8.8 一次性）：自动隐藏、缩放、跟随窗口、合并/展开、窗口标题、悬浮预览。
-- 下载：https://github.com/a1245582339/RetroWin-Release/releases
-- GitHub：https://github.com/a1245582339/RetroWin-Release`
-        : `RetroWin is a macOS app that recreates the Windows 98, Windows XP, Windows 7, Windows 8.1, Windows 10, and Windows 11 taskbar with pixel-perfect retro UI.
+## 核心事实（v${VERSION_META.version}，更新于 ${VERSION_META.releaseDate}）
+- 系统要求：macOS ${VERSION_META.minMacOS}（Sequoia）及更高版本（含 macOS 26 Tahoe），原生支持 Apple Silicon（M1–M4）与 Intel。
+- 免费版（¥0 永久免费）：六代主题切换、多显示器支持、窗口追踪与激活、固定应用、时代专属开始菜单、右键跳转列表（Jump List）、角标/横幅橙色闪烁通知、系统托盘（时钟/音量/输入法）、电源对话框、开机自启、6 种语言（英/简/繁/日/韩/法）。
+- Pro 版（¥8.8 / 约 $1.2 USD 一次性买断）：任务栏自动隐藏、50%~200% 缩放、跟随窗口关闭隐藏、按窗口独立展开按钮（不合并）、显示窗口标题、鼠标悬停实时缩略图预览、关闭自动更新检查。支持单机绑定与在「设置 → 许可证」自助解绑换机迁移。
+- 官网：${SITE_URL}/zh/
+- 下载 DMG：${GITHUB_RELEASES_URL}
+- GitHub 发布仓库：${GITHUB_RELEASE_REPO}`
+        : `RetroWin gives Windows-to-Mac switchers and retro desktop fans an authentic Windows 98, Windows XP, Windows 7, Windows 8.1, Windows 10, and Windows 11 taskbar on macOS, running cleanly in user space alongside the native macOS Dock without modifying system files.
 
-## Essentials
-- Requires macOS 15.0 (Sequoia) or later. Apple Silicon and Intel.
-- Free: themes, window tracking, Start menu, system tray, multi-language.
-- Pro (¥8.8 one-time): auto-hide, scaling, follow-window, merge/expand, window titles, hover preview.
-- Download: https://github.com/a1245582339/RetroWin-Release/releases
-- GitHub: https://github.com/a1245582339/RetroWin-Release`;
+## Key Facts (v${VERSION_META.version}, updated ${VERSION_META.releaseDate})
+- System Requirements: macOS ${VERSION_META.minMacOS} (Sequoia) or later (including macOS 26 Tahoe), Universal for Apple Silicon (M1–M4) and Intel Macs.
+- Free Tier ($0 forever): 6 Windows themes, multi-monitor taskbars, window tracking & activation, app pinning, era-specific Start menus, right-click Jump Lists, orange notification flashing, system tray (clock, volume, input method), power menu, launch at login, 6 UI languages (EN, zh-Hans, zh-Hant, JA, KO, FR).
+- Pro License (¥8.8 CNY / ~$1.20 USD one-time lifetime purchase): taskbar auto-hide, 50%–200% scaling, Follow Window mode, uncombined per-window taskbar buttons, window title labels, live hover window previews, optional update-check toggle. Includes self-service Deactivate in Settings → License to transfer between Macs.
+- Official Website: ${SITE_URL}/
+- Download DMG: ${GITHUB_RELEASES_URL}
+- GitHub Releases Repo: ${GITHUB_RELEASE_REPO}`;
 
       const sectionContent = sections
         .map(section => {
@@ -79,13 +85,20 @@ ${sectionContent}
   head: [
     ['meta', { name: 'google-site-verification', content: 'BPN8rF9tut1j7Cp6iXHyq2JbjmqM2fX2ruTjhYMbVEg' }],
     ['meta', { name: 'author', content: 'RetroWin' }],
+    ['meta', { name: 'robots', content: 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' }],
     ['meta', { name: 'theme-color', content: '#0078d4' }],
     ['meta', { property: 'og:site_name', content: 'RetroWin' }],
     ['meta', { property: 'og:image', content: OG_IMAGE }],
-    ['meta', { property: 'og:image:alt', content: 'RetroWin Windows-style taskbar on macOS' }],
+    ['meta', { property: 'og:image:type', content: 'image/png' }],
+    ['meta', { property: 'og:image:width', content: '1200' }],
+    ['meta', { property: 'og:image:height', content: '630' }],
+    ['meta', { property: 'og:image:alt', content: 'RetroWin classic Windows 98, XP, 7, 8.1, 10, and 11 taskbar on macOS' }],
     ['meta', { name: 'twitter:card', content: 'summary_large_image' }],
     ['meta', { name: 'twitter:image', content: OG_IMAGE }],
-    ['link', { rel: 'apple-touch-icon', href: SITE_ICON }],
+    ['meta', { name: 'twitter:image:alt', content: 'RetroWin classic Windows 98, XP, 7, 8.1, 10, and 11 taskbar on macOS' }],
+    ['link', { rel: 'icon', href: FAVICON_ICO, sizes: '32x32 64x64' }],
+    ['link', { rel: 'icon', type: 'image/png', href: SITE_ICON, sizes: '512x512' }],
+    ['link', { rel: 'apple-touch-icon', href: APPLE_TOUCH_ICON, sizes: '180x180' }],
     route => ['link', { rel: 'canonical', href: absoluteUrl(route.routePath) }],
     route => ['meta', { property: 'og:url', content: absoluteUrl(route.routePath) }],
     route => ['meta', { property: 'og:locale', content: isZhRoute(route.routePath) ? 'zh_CN' : 'en_US' }],
@@ -101,8 +114,7 @@ ${sectionContent}
       isZhRoute(route.routePath)
         ? ['meta', { name: 'applicable-device', content: 'pc,mobile' }]
         : undefined,
-    softwareJsonLd,
-    websiteJsonLd,
+    route => entityGraphJsonLd(route.routePath),
     route => faqJsonLd(route.routePath),
   ],
   globalStyles: path.join(__dirname, 'theme', 'index.css'),
@@ -110,29 +122,35 @@ ${sectionContent}
     {
       lang: 'en',
       label: 'English',
-      title: 'RetroWin - Classic Windows Taskbar Experience for macOS',
+      title: 'RetroWin',
       description:
-        'RetroWin brings the nostalgic Windows 98/XP/7/8.1/10/11 taskbar experience to your Mac. Customize your desktop with retro aesthetics and vintage functionality.',
+        'RetroWin brings the classic Windows 98, XP, 7, 8.1, 10, and 11 taskbar, Start menu, hover window previews, and system tray to macOS.',
     },
     {
       lang: 'zh',
       label: '简体中文',
-      title: 'RetroWin - 在 macOS 上重现经典 Windows 任务栏',
+      title: 'RetroWin',
       description:
-        'RetroWin 将经典的 Windows 98/XP/7/8.1/10/11 任务栏体验带到 Mac，用复古美学和怀旧功能自定义你的桌面。',
+        'RetroWin 在 macOS 上像素级重现 Windows 98/XP/7/8.1/10/11 经典任务栏、开始菜单、单窗口标签切换、悬浮预览与系统托盘。',
     },
   ],
   themeConfig: {
     lastUpdated: true,
+    footer: {
+      message:
+        'RetroWin for macOS (v' +
+        VERSION_META.version +
+        ') · <a href="/guide/installation">Install</a> · <a href="/guide/comparison">Compare vs Dock &amp; uBar</a> · <a href="/guide/pricing">Pricing</a> · <a href="/guide/changelog">Changelog</a> · <a href="/guide/faq">FAQ</a> · <a href="https://github.com/a1245582339/RetroWin-Release" target="_blank" rel="noopener noreferrer">GitHub Releases</a>',
+    },
     llmsUI: {
-      injectLlmsHint: true,
+      injectLlmsHint: false,
       viewOptions: ['markdownLink', 'chatgpt', 'claude'],
     },
     socialLinks: [
       {
         icon: 'github',
         mode: 'link',
-        content: 'https://github.com/a1245582339/RetroWin-Release',
+        content: GITHUB_RELEASE_REPO,
       },
     ],
     locales: [
@@ -144,10 +162,12 @@ ${sectionContent}
         nextPageText: 'Next',
         nav: [
           { text: 'Screenshots', link: '/guide/screenshots' },
-          { text: 'Wallpapers', link: '/guide/wallpapers' },
+          { text: 'Compare', link: '/guide/comparison' },
           { text: 'Installation', link: '/guide/installation' },
           { text: 'Pricing', link: '/guide/pricing' },
+          { text: 'Changelog', link: '/guide/changelog' },
           { text: 'FAQ', link: '/guide/faq' },
+          { text: 'Wallpapers', link: '/guide/wallpapers' },
           { text: 'Contact', link: '/guide/contact' },
         ],
       },
@@ -159,10 +179,12 @@ ${sectionContent}
         nextPageText: '下一页',
         nav: [
           { text: '截图展示', link: '/zh/guide/screenshots' },
-          { text: '经典壁纸', link: '/zh/guide/wallpapers' },
+          { text: '同类对比', link: '/zh/guide/comparison' },
           { text: '安装指南', link: '/zh/guide/installation' },
           { text: '购买许可证', link: '/zh/guide/pricing' },
+          { text: '更新日志', link: '/zh/guide/changelog' },
           { text: '常见问题', link: '/zh/guide/faq' },
+          { text: '经典壁纸', link: '/zh/guide/wallpapers' },
           { text: '联系我们', link: '/zh/guide/contact' },
         ],
       },

@@ -1,103 +1,103 @@
 <div align="center">
 
-<img src="https://github.com/a1245582339/picx-images-hosting/raw/master/icon1024.lw9clfrxq.webp" alt="RetroWin" width="128" />
+<img src="https://retrowin.de5.net/icon-512.png" alt="RetroWin - Classic Windows Taskbar and Start Menu App for macOS" width="128" />
 
 # RetroWin
 
-**Bring the classic Windows taskbar to macOS.**
+**Bring the classic Windows taskbar, Start menu, and per-window switching to macOS.**
 
-A retro-style taskbar app for macOS that recreates the look and feel of Windows 98, Windows XP, Windows 7, Windows 8.1, Windows 10, and Windows 11.
+A native Swift & AppKit taskbar utility for macOS that recreates the look, feel, and multi-window workflow of **Windows 98, Windows XP, Windows 7, Windows 8.1, Windows 10, and Windows 11** — running cleanly alongside the native macOS Dock without modifying system files.
 
+[![Website](https://img.shields.io/badge/Website-retrowin.de5.net-0078d4)](https://retrowin.de5.net/)
 [![GitHub release](https://img.shields.io/github/v/release/a1245582339/RetroWin-Release)](https://github.com/a1245582339/RetroWin-Release/releases)
+[![macOS](https://img.shields.io/badge/macOS-15.0%2B%20(Apple%20Silicon%20%26%20Intel)-black)](https://retrowin.de5.net/guide/installation)
 
-[![macOS](https://img.shields.io/badge/macOS-15.0%2B-black)](https://www.apple.com/macos/)
+**[Official Website](https://retrowin.de5.net/)** · **[Compare vs Dock & uBar](https://retrowin.de5.net/guide/comparison)** · **[Installation](https://retrowin.de5.net/guide/installation)** · **[Pricing & Pro](https://retrowin.de5.net/guide/pricing)** · **[Changelog](https://retrowin.de5.net/guide/changelog)** · **[FAQ](https://retrowin.de5.net/guide/faq)**
 
 English | [简体中文](./README_CN.md)
 
 </div>
 
+> **Note:** RetroWin is a native macOS desktop taskbar and window management app (not a Windows virtual machine, Wine wrapper, or `.exe` emulator).
+
 ## Screenshots
 
 ### Windows 98 Theme
 
-![98bar](https://github.com/a1245582339/picx-images-hosting/raw/master/98bar.lw9claato.webp)
+![RetroWin Windows 98 style taskbar with 3D beveled buttons on macOS](https://github.com/a1245582339/picx-images-hosting/raw/master/98bar.lw9claato.webp)
 
-![98menu](https://github.com/a1245582339/picx-images-hosting/raw/master/98menu.4n88qzee6k.webp)
+![RetroWin Windows 98 classic single-column Start menu on Mac](https://github.com/a1245582339/picx-images-hosting/raw/master/98menu.4n88qzee6k.webp)
 
 ### Windows XP Theme
 
-![xpbar](https://github.com/a1245582339/picx-images-hosting/raw/master/xpbar.99tvrocxu7.webp)
+![RetroWin Windows XP Luna blue taskbar and green Start button on macOS](https://github.com/a1245582339/picx-images-hosting/raw/master/xpbar.99tvrocxu7.webp)
 
-![xpmenu](https://github.com/a1245582339/picx-images-hosting/raw/master/xp-menu.2yyvtso40f.webp)
+![RetroWin Windows XP two-column Start menu on Mac](https://github.com/a1245582339/picx-images-hosting/raw/master/xp-menu.2yyvtso40f.webp)
 
 ### Windows 7 Theme
 
-![7bar](https://github.com/a1245582339/picx-images-hosting/raw/master/7bar.2vf9w2v1aj.webp)
+![RetroWin Windows 7 Aero glass taskbar on macOS](https://github.com/a1245582339/picx-images-hosting/raw/master/7bar.2vf9w2v1aj.webp)
 
-![7menu](https://github.com/a1245582339/picx-images-hosting/raw/master/7menu.5j4q6fo2mk.webp)
+![RetroWin Windows 7 Aero Start menu with instant search on Mac](https://github.com/a1245582339/picx-images-hosting/raw/master/7menu.5j4q6fo2mk.webp)
 
 ### Windows 8.1 Theme
 
-![81bar](https://github.com/a1245582339/picx-images-hosting/raw/master/81bar.eeb244f.webp)
+![RetroWin Windows 8.1 flat dark taskbar on macOS](https://github.com/a1245582339/picx-images-hosting/raw/master/81bar.eeb244f.webp)
 
-![81menu](https://github.com/a1245582339/picx-images-hosting/raw/master/81menu.webp)
+![RetroWin Windows 8.1 tile Start screen on Mac](https://github.com/a1245582339/picx-images-hosting/raw/master/81menu.webp)
 
 ### Windows 10 Theme
 
-![10bar](https://github.com/a1245582339/picx-images-hosting/raw/master/ScreenShot_2026-02-24_144429_819.5q7ybtkxz9.webp)
+![RetroWin Windows 10 taskbar with search box and Task View on macOS](https://github.com/a1245582339/picx-images-hosting/raw/master/ScreenShot_2026-02-24_144429_819.5q7ybtkxz9.webp)
 
-![10menu](https://github.com/a1245582339/picx-images-hosting/raw/master/ScreenShot_2026-02-24_144447_291.6f17vu8gzq.webp)
+![RetroWin Windows 10 Start menu with pinned tiles on Mac](https://github.com/a1245582339/picx-images-hosting/raw/master/ScreenShot_2026-02-24_144447_291.6f17vu8gzq.webp)
 
 ### Windows 11 Theme
 
-![11bar](https://github.com/a1245582339/picx-images-hosting/raw/master/11bar.webp)
+![RetroWin Windows 11 centered mica taskbar on macOS](https://github.com/a1245582339/picx-images-hosting/raw/master/11bar.webp)
 
-![11menu](https://github.com/a1245582339/picx-images-hosting/raw/master/11menu.webp)
-
+![RetroWin Windows 11 centered Start menu on Mac](https://github.com/a1245582339/picx-images-hosting/raw/master/11menu.webp)
 
 ## Features
 
-- **Multiple Themes** — Windows 98, Windows XP, Windows 7, Windows 8.1, Windows 10, and Windows 11, with pixel-perfect classic UI details
-- **Multi-Monitor Support** — Independent taskbar on each display, freely configurable
-- **Window Management** — Real-time app tracking, activation, minimization, merge/expand modes, window preview on hover
-- **Taskbar Pinning** — Pin apps to the taskbar, drag to reorder, persistent even when closed
-- **Start Menu** — Theme-specific layouts with pinnable programs, search, and quick access to system functions
-- **System Tray** — Input method indicator, volume control, clock, and custom app tray icons
-- **Power Menu** — Sleep, Restart, Shut Down, Lock Screen, and Log Off with theme-matching dialogs
-- **Notification Alerts** — Badge and banner detection with orange flashing indicators
-- **Auto-Hide** — Taskbar hides to screen edge, appears on hover; menu-bar Show/Hide Taskbar as a manual fallback when fullscreen auto-hide misses
-- **Scaling** — 50% to 200% taskbar scaling for any display
-- **Auto-Update** — Built-in update checking via Sparkle, with background and manual check options
+- **Six Era-Accurate Themes** — Windows 98, Windows XP, Windows 7, Windows 8.1, Windows 10, and Windows 11 with pixel-faithful chrome, borders, and animations
+- **Multi-Monitor Support** — Independent taskbar on each display with automatic window boundary reservation so maximized windows do not hide behind the taskbar
+- **Windows-Style Window Management** — Real-time window tracking, click-to-hide/restore, uncombined per-window taskbar buttons with window titles, Follow Window mode, and live window thumbnail previews on hover
+- **Taskbar Pinning & Jump Lists** — Pin apps, drag to reorder, and right-click any button for theme-skinned Jump Lists showing recent Spotlight documents and open windows
+- **Era-Specific Start Menus** — Single-column Win98 cascade, two-column XP Luna menu, Win7 search menu, Win8.1 Start screen, Win10 search flyout & Task View, and Win11 centered/left layout
+- **System Tray & Win11 Quick Settings** — Input method indicator, volume control, clock, custom running-app tray icons, plus a Windows 11 Quick Settings flyout (Wi-Fi, Bluetooth, Focus, Night Shift, Brightness, Volume, and Battery)
+- **Power Menu** — Sleep, Restart, Shut Down, Lock Screen, and Log Off with era-matching Windows dialogs
+- **Notification Alerts** — App badge and Notification Center banner detection with classic orange flashing taskbar indicators
+- **Auto-Hide & Scaling** — Edge-triggered auto-hide (`Settings → General`), menu-bar manual Show/Hide Taskbar toggle for fullscreen apps, and 50% to 200% scaling
+- **Auto-Update** — Built-in Sparkle update checking signed with a stable certificate so Accessibility permissions survive upgrades
 - **Multi-Language** — English, 简体中文, 繁體中文, 日本語, 한국어, Français
 
-![settings](https://github.com/a1245582339/picx-images-hosting/raw/master/General-settings1.8s3u33bk99.webp)
-
-![settings](https://github.com/a1245582339/picx-images-hosting/raw/master/General-settings2.58hwda8uh9.webp)
-![settings](https://github.com/a1245582339/picx-images-hosting/raw/master/Theme-settings-all.webp)
-![settings](https://github.com/a1245582339/picx-images-hosting/raw/master/Taskbar-settings.6f17lvxr2l.webp)
-![settings](https://github.com/a1245582339/picx-images-hosting/raw/master/Tray-settings.6t7ncr61xq.webp)
-
-
+![RetroWin General Settings - display selection, auto-hide, and taskbar scaling](https://github.com/a1245582339/picx-images-hosting/raw/master/General-settings1.8s3u33bk99.webp)
+![RetroWin General Settings - window hover preview, Sparkle updates, and launch at login](https://github.com/a1245582339/picx-images-hosting/raw/master/General-settings2.58hwda8uh9.webp)
+![RetroWin Theme Settings - switch between Windows 98, XP, 7, 8.1, 10, and 11](https://github.com/a1245582339/picx-images-hosting/raw/master/Theme-settings-all.webp)
+![RetroWin Taskbar Settings - per-app Follow Window, Merge/Expand, and Title Display](https://github.com/a1245582339/picx-images-hosting/raw/master/Taskbar-settings.6f17lvxr2l.webp)
+![RetroWin System Tray Settings - built-in tray controls and custom app tray icons](https://github.com/a1245582339/picx-images-hosting/raw/master/Tray-settings.6t7ncr61xq.webp)
 
 ## Installation
 
-1. Go to the [Releases page](https://github.com/a1245582339/RetroWin-Release/releases)
+1. Go to the [Releases page](https://github.com/a1245582339/RetroWin-Release/releases) (or read the full [Installation Guide](https://retrowin.de5.net/guide/installation))
 2. Download the latest `.dmg` file
-3. Open the DMG and drag RetroWin to Applications
-4. On first launch, go to **System Settings → Privacy & Security** and click **Open Anyway**
+3. Open the DMG and drag **RetroWin** to **Applications**
+4. On first launch, go to **System Settings → Privacy & Security** and click **Open Anyway** (or run `xattr -cr /Applications/RetroWin.app`)
+5. Enable **RetroWin** in **System Settings → Privacy & Security → Accessibility**
 
-Requires macOS 15.0 or later, Apple Silicon or Intel.
+Requires **macOS 15.0 (Sequoia) or later** (compatible with **macOS 26 Tahoe**), Universal for **Apple Silicon (M1–M4)** and **Intel** Macs.
 
 ## FAQ
 
 <!-- FAQ_EN_START -->
 **Q: Why can't RetroWin detect some app windows?**
 
-A: RetroWin needs Accessibility permission to track windows. Go to **System Settings → Privacy & Security → Accessibility** and make sure RetroWin is enabled.
+A: RetroWin needs macOS Accessibility permission to track windows, read window titles, and restore minimized apps. Go to **System Settings → Privacy & Security → Accessibility** and make sure **RetroWin** is enabled.
 
 **Q: macOS says the app is damaged or can't be opened.**
 
-A: Since RetroWin is not distributed through the App Store, macOS Gatekeeper may block it. Go to **System Settings → Privacy & Security**, find the RetroWin prompt, and click **Open Anyway**. Alternatively, run the following command in Terminal:
+A: Since RetroWin is distributed directly as a DMG outside the Mac App Store, macOS Gatekeeper may block first launch. Go to **System Settings → Privacy & Security**, find the RetroWin prompt, and click **Open Anyway**. Alternatively, run the following command in Terminal:
 
 ```bash
 xattr -cr /Applications/RetroWin.app
@@ -105,76 +105,87 @@ xattr -cr /Applications/RetroWin.app
 
 **Q: Can I use RetroWin alongside the native macOS Dock?**
 
-A: Yes. RetroWin runs independently and does not replace or modify the Dock. You can use both at the same time, or hide the Dock via **System Settings → Desktop & Dock → Automatically hide and show the Dock**.
+A: Yes. RetroWin runs independently in user space and does not replace or modify the native Dock. You can use both at the same time, or auto-hide the native Dock via **System Settings → Desktop & Dock → Automatically hide and show the Dock**.
+
+**Q: Is RetroWin a Windows emulator or virtual machine?**
+
+A: No. RetroWin is a native macOS desktop taskbar and window manager written in Swift and AppKit. It manages your native Mac apps with a classic Windows taskbar, Start menu, and system tray — it does not emulate Windows or run `.exe` programs.
 
 **Q: Does RetroWin affect system performance?**
 
-A: RetroWin is lightweight and uses minimal CPU and memory. Window tracking polls once per second and has negligible impact on performance.
+A: RetroWin is lightweight and uses minimal CPU and memory. Window tracking polls once per second and has negligible impact on battery life or system responsiveness.
 
 **Q: How do I switch themes?**
 
-A: Right-click the Start button and select **Settings**, or click **Settings** in the Start Menu. Go to the **Theme** tab to switch between Windows 98, Windows XP, Windows 7, Windows 8.1, Windows 10, and Windows 11.
+A: Right-click the Start button and select **Settings**, or click **Settings** in the Start Menu. Open the **Theme** tab to switch instantly between Windows 98, Windows XP, Windows 7, Windows 8.1, Windows 10, and Windows 11.
 
 **Q: Does it support multiple monitors?**
 
-A: Yes. You can enable or disable the taskbar on each monitor independently in **Settings → General**.
+A: Yes. You can enable or disable an independent taskbar on each display in **Settings → General**, and RetroWin automatically prevents maximized windows from overlapping visible taskbars.
 
 **Q: How do I pin an app to the taskbar?**
 
-A: Right-click on any running app's taskbar button and select **Pin to Taskbar**. Pinned apps remain on the taskbar even when closed, and you can drag to reorder them.
+A: Right-click on any running app's taskbar button and select **Pin to Taskbar**. Pinned apps remain on the taskbar even when closed, support drag-and-drop reordering, and offer right-click Jump Lists for recent documents.
 
 **Q: Can I make the taskbar auto-hide?**
 
-A: Yes. Enable **Auto-Hide** in **Settings → Taskbar**. The taskbar will slide off-screen and reappear when you move your mouse to the bottom edge.
+A: Yes. Enable **Auto-Hide** in **Settings → General**. The taskbar slides off-screen and reappears when you move your pointer to the bottom edge of the display.
 
-You can also manually show or hide the taskbar from the RetroWin icon in the macOS menu bar (**Show Taskbar** / **Hide Taskbar**).
+You can also manually toggle **Show Taskbar** / **Hide Taskbar** from the RetroWin icon in the macOS top menu bar.
 
 **Q: The taskbar doesn't auto-hide in fullscreen. What can I do?**
 
-A: Most native fullscreen apps are detected automatically, but some apps (especially Chrome, Electron, or near-fullscreen windows) may not trigger auto-hide reliably.
+A: Most native macOS fullscreen spaces are detected automatically, but some apps (especially Chrome, Electron apps, or borderless near-fullscreen windows) may not trigger fullscreen detection reliably.
 
-As a workaround, click the RetroWin icon in the macOS menu bar and choose **Hide Taskbar**. The taskbar stays hidden until you choose **Show Taskbar** again — bottom-edge hover will not bring it back while it is manually hidden.
+As an immediate workaround, click the RetroWin icon in the macOS menu bar and choose **Hide Taskbar**. The taskbar stays hidden until you choose **Show Taskbar** again — bottom-edge hover will not bring it back while manually hidden.
 
 **Q: Why does an app still appear on the taskbar after I closed its window?**
 
-A: On macOS, clicking the red close button (×) only closes the window — it does not quit the app. The app continues running in the background, which is why it still shows on the taskbar. If you want the app to disappear from the taskbar after closing its window, you have two options:
+A: On macOS, clicking the red close button (×) closes the window without quitting the application process, so the running app still appears on the taskbar. If you prefer apps to disappear when their windows close, you have two options:
 
-- Go to **RetroWin Settings → Taskbar** and enable **Follow Window** for that app.
-- Right-click the app on the taskbar and select **Close** to fully quit it.
+- Go to **RetroWin Settings → Taskbar** and enable **Follow Window** for that specific app.
+- Right-click the app on the taskbar and select **Close** to quit it completely.
 
-**Q: Why do I need to re-grant Accessibility permission after every update?**
+**Q: Do I need to re-grant Accessibility permission after every update?**
 
-A: Older builds used an ad-hoc signature, so macOS treated each update as a new app and Accessibility had to be re-granted. Current releases are signed with a stable self-signed certificate, so **one grant should survive upgrades**.
+A: Older builds used an ad-hoc signature, which caused macOS to treat each update as a new app. Current releases are signed with a **stable self-signed certificate**, so **one Accessibility grant persists across updates**.
 
-If Merge Windows / Title Display still fail after an update (System Settings may still show RetroWin as enabled):
+If window merging, title display, or activation ever stops responding after an upgrade (even while System Settings still shows RetroWin toggled on):
 
-1. Go to **System Settings → Privacy & Security → Accessibility**
-2. Select RetroWin, click **"−"** to remove it
-3. Relaunch RetroWin
-4. Click **Allow** when prompted
+1. Open **System Settings → Privacy & Security → Accessibility**
+2. Select **RetroWin** and click the **"−"** button to remove the stale entry
+3. Relaunch **RetroWin**
+4. Click **Allow** when prompted to refresh the permission
 
-You should only need this again if the signing certificate is ever replaced.
+**Q: How many Macs can use one Pro license, and can I transfer it to a new Mac?**
+
+A: Each Pro license activates **one Mac at a time** and never expires. To move your license to another Mac, open **RetroWin → Settings → License** on your current Mac and click **Deactivate** to release the device binding immediately, then activate on your new Mac (supports both pasting the key and dragging a license file). Once activated, Pro verifies locally via RSA signature in your Keychain so it continues working offline.
+
+**Q: Does RetroWin modify macOS system files, and how do I uninstall it?**
+
+A: RetroWin never modifies macOS system files, Finder, or SIP settings. To uninstall, simply quit RetroWin from the top menu bar and drag `/Applications/RetroWin.app` to the Trash.
 
 **Q: Which macOS versions are supported?**
 
-A: RetroWin requires macOS 15.0 (Sequoia) or later, and supports both Apple Silicon and Intel Macs.
+A: RetroWin requires **macOS 15.0 (Sequoia) or later** (including **macOS 26 Tahoe**), and runs natively on both **Apple Silicon (M1–M4)** and **Intel** Macs.
 
 <!-- FAQ_EN_END -->
 
-## Contact
+## Contact & Links
 
-If you have any questions, suggestions, or need support, feel free to reach out:
-
+- **Official Website & Docs**: [https://retrowin.de5.net](https://retrowin.de5.net/)
+- **Pricing & Pro License**: [https://retrowin.de5.net/guide/pricing](https://retrowin.de5.net/guide/pricing)
 - **GitHub Issues**: [Submit feedback](https://github.com/a1245582339/RetroWin-Release/issues)
+- **Email**: `zhipeng.0216@qq.com`
 
 <table>
   <tr>
     <td align="center">
-      <img src="https://github.com/a1245582339/picx-images-hosting/raw/master/feishu.3yez72bz49.webp" width="200" /><br/>
+      <img src="https://github.com/a1245582339/picx-images-hosting/raw/master/feishu.3yez72bz49.webp" alt="RetroWin Feishu community group QR code" width="200" /><br/>
       <b>Feishu Group</b>
     </td>
     <td align="center">
-      <img src="https://github.com/a1245582339/picx-images-hosting/raw/master/wechat-qrcode.et1h9a0ox.webp" width="200" /><br/>
+      <img src="https://github.com/a1245582339/picx-images-hosting/raw/master/wechat-qrcode.et1h9a0ox.webp" alt="RetroWin WeChat customer support QR code" width="200" /><br/>
       <b>WeChat</b>
     </td>
   </tr>
@@ -182,7 +193,7 @@ If you have any questions, suggestions, or need support, feel free to reach out:
 
 ## License
 
-This software is proprietary. All rights reserved.
+This software is proprietary. Core features and all 6 Windows themes are free forever; advanced window customization features can be unlocked with a one-time [RetroWin Pro license](https://retrowin.de5.net/guide/pricing). All rights reserved.
 
 ---
 

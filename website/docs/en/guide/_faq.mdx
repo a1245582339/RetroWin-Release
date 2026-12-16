@@ -1,10 +1,10 @@
 ## Why can't RetroWin detect some app windows?
 
-RetroWin needs Accessibility permission to track windows. Go to **System Settings → Privacy & Security → Accessibility** and make sure RetroWin is enabled.
+RetroWin needs macOS Accessibility permission to track windows, read window titles, and restore minimized apps. Go to **System Settings → Privacy & Security → Accessibility** and make sure **RetroWin** is enabled.
 
 ## macOS says the app is damaged or can't be opened.
 
-Since RetroWin is not distributed through the App Store, macOS Gatekeeper may block it. Go to **System Settings → Privacy & Security**, find the RetroWin prompt, and click **Open Anyway**. Alternatively, run the following command in Terminal:
+Since RetroWin is distributed directly as a DMG outside the Mac App Store, macOS Gatekeeper may block first launch. Go to **System Settings → Privacy & Security**, find the RetroWin prompt, and click **Open Anyway**. Alternatively, run the following command in Terminal:
 
 ```bash
 xattr -cr /Applications/RetroWin.app
@@ -12,52 +12,66 @@ xattr -cr /Applications/RetroWin.app
 
 ## Can I use RetroWin alongside the native macOS Dock?
 
-Yes. RetroWin runs independently and does not replace or modify the Dock. You can use both at the same time, or hide the Dock via **System Settings → Desktop & Dock → Automatically hide and show the Dock**.
+Yes. RetroWin runs independently in user space and does not replace or modify the native Dock. You can use both at the same time, or auto-hide the native Dock via **System Settings → Desktop & Dock → Automatically hide and show the Dock**.
+
+## Is RetroWin a Windows emulator or virtual machine?
+
+No. RetroWin is a native macOS desktop taskbar and window manager written in Swift and AppKit. It manages your native Mac apps with a classic Windows taskbar, Start menu, and system tray — it does not emulate Windows or run `.exe` programs.
 
 ## Does RetroWin affect system performance?
 
-RetroWin is lightweight and uses minimal CPU and memory. Window tracking polls once per second and has negligible impact on performance.
+RetroWin is lightweight and uses minimal CPU and memory. Window tracking polls once per second and has negligible impact on battery life or system responsiveness.
 
 ## How do I switch themes?
 
-Right-click the Start button and select **Settings**, or click **Settings** in the Start Menu. Go to the **Theme** tab to switch between Windows 98, Windows XP, Windows 7, Windows 8.1, Windows 10, and Windows 11.
+Right-click the Start button and select **Settings**, or click **Settings** in the Start Menu. Open the **Theme** tab to switch instantly between Windows 98, Windows XP, Windows 7, Windows 8.1, Windows 10, and Windows 11.
 
 ## Does it support multiple monitors?
 
-Yes. You can enable or disable the taskbar on each monitor independently in **Settings → General**.
+Yes. You can enable or disable an independent taskbar on each display in **Settings → General**, and RetroWin automatically prevents maximized windows from overlapping visible taskbars.
 
 ## How do I pin an app to the taskbar?
 
-Right-click on any running app's taskbar button and select **Pin to Taskbar**. Pinned apps remain on the taskbar even when closed, and you can drag to reorder them.
+Right-click on any running app's taskbar button and select **Pin to Taskbar**. Pinned apps remain on the taskbar even when closed, support drag-and-drop reordering, and offer right-click Jump Lists for recent documents.
 
 ## Can I make the taskbar auto-hide?
 
-Yes. Enable **Auto-Hide** in **Settings → Taskbar**. The taskbar will slide off-screen and reappear when you move your mouse to the bottom edge.
+Yes. Enable **Auto-Hide** in **Settings → General**. The taskbar slides off-screen and reappears when you move your pointer to the bottom edge of the display.
 
-You can also manually show or hide the taskbar from the RetroWin icon in the macOS menu bar (**Show Taskbar** / **Hide Taskbar**).
+You can also manually toggle **Show Taskbar** / **Hide Taskbar** from the RetroWin icon in the macOS top menu bar.
 
 ## The taskbar doesn't auto-hide in fullscreen. What can I do?
 
-Most native fullscreen apps are detected automatically, but some apps (especially Chrome, Electron, or near-fullscreen windows) may not trigger auto-hide reliably.
+Most native macOS fullscreen spaces are detected automatically, but some apps (especially Chrome, Electron apps, or borderless near-fullscreen windows) may not trigger fullscreen detection reliably.
 
-As a workaround, click the RetroWin icon in the macOS menu bar and choose **Hide Taskbar**. The taskbar stays hidden until you choose **Show Taskbar** again — bottom-edge hover will not bring it back while it is manually hidden.
+As an immediate workaround, click the RetroWin icon in the macOS menu bar and choose **Hide Taskbar**. The taskbar stays hidden until you choose **Show Taskbar** again — bottom-edge hover will not bring it back while manually hidden.
 
 ## Why does an app still appear on the taskbar after I closed its window?
 
-On macOS, clicking the red close button (×) only closes the window — it does not quit the app. The app continues running in the background, which is why it still shows on the taskbar. If you want the app to disappear from the taskbar after closing its window, you have two options:
+On macOS, clicking the red close button (×) closes the window without quitting the application process, so the running app still appears on the taskbar. If you prefer apps to disappear when their windows close, you have two options:
 
-- Go to **RetroWin Settings → Taskbar** and enable **Follow Window** for that app.
-- Right-click the app on the taskbar and select **Close** to fully quit it.
+- Go to **RetroWin Settings → Taskbar** and enable **Follow Window** for that specific app.
+- Right-click the app on the taskbar and select **Close** to quit it completely.
 
-## Why do I need to re-grant Accessibility permission after every update?
+## Do I need to re-grant Accessibility permission after every update?
 
-macOS ties Accessibility permission to the app's code signature. Since RetroWin is not signed with an Apple Developer certificate, each update produces a different signature, and macOS treats it as a new app. To fix this after updating:
+Older builds used an ad-hoc signature, which caused macOS to treat each update as a new app. Current releases are signed with a **stable self-signed certificate**, so **one Accessibility grant persists across updates**.
 
-1. Go to **System Settings → Privacy & Security → Accessibility**
-2. Select RetroWin in the list, click the **"−"** button to remove it
-3. Relaunch RetroWin
-4. A system prompt will appear — click **Allow** to re-grant permission
+If window merging, title display, or activation ever stops responding after an upgrade (even while System Settings still shows RetroWin toggled on):
+
+1. Open **System Settings → Privacy & Security → Accessibility**
+2. Select **RetroWin** and click the **"−"** button to remove the stale entry
+3. Relaunch **RetroWin**
+4. Click **Allow** when prompted to refresh the permission
+
+## How many Macs can use one Pro license, and can I transfer it to a new Mac?
+
+Each Pro license activates **one Mac at a time** and never expires. To move your license to another Mac, open **RetroWin → Settings → License** on your current Mac and click **Deactivate** to release the device binding immediately, then activate on your new Mac (supports both pasting the key and dragging a license file). Once activated, Pro verifies locally via RSA signature in your Keychain so it continues working offline.
+
+## Does RetroWin modify macOS system files, and how do I uninstall it?
+
+RetroWin never modifies macOS system files, Finder, or SIP settings. To uninstall, simply quit RetroWin from the top menu bar and drag `/Applications/RetroWin.app` to the Trash.
 
 ## Which macOS versions are supported?
 
-RetroWin requires macOS 15.0 (Sequoia) or later, and supports both Apple Silicon and Intel Macs.
+RetroWin requires **macOS 15.0 (Sequoia) or later** (including **macOS 26 Tahoe**), and runs natively on both **Apple Silicon (M1–M4)** and **Intel** Macs.

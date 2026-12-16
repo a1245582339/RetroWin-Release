@@ -1,56 +1,70 @@
 ---
-title: RetroWin Screenshots – Windows 98/XP/7/10/11 Taskbar on Mac
-description: Screenshots of RetroWin on macOS, including Windows 98, XP, 7, 8.1, 10, and 11 taskbar themes, Start menus, and settings.
+title: "Theme Screenshots: Windows 98, XP, 7, 8.1, 10 & 11 on Mac"
+description: Explore RetroWin screenshots on macOS across Windows 98, XP, 7, 8.1, 10, and 11 themes — including era-accurate Start menus, Jump Lists, and settings panels.
 ---
 
-# RetroWin Screenshots
+# RetroWin Screenshots & Theme Guide
 
-See how RetroWin recreates the classic Windows taskbar experience on macOS.
+RetroWin does more than swap colors: each theme changes taskbar geometry, button borders, Start menu layout, right-click Jump List skinning, and shutdown dialogs to match its Windows generation on macOS.
 
 ## Windows 98 Theme
 
-![RetroWin Windows 98 style taskbar on macOS](https://github.com/a1245582339/picx-images-hosting/raw/master/98bar.lw9claato.webp)
+Classic 3D beveled gray chrome (`Classic3DBorder`), recessed active window buttons, sunken system tray clock box, and the iconic vertical `Windows 98` banner along a single-column cascading Start menu.
 
-![RetroWin Windows 98 classic start menu on Mac](https://github.com/a1245582339/picx-images-hosting/raw/master/98menu.4n88qzee6k.webp)
+![RetroWin Windows 98 style taskbar with 3D beveled buttons on macOS](https://github.com/a1245582339/picx-images-hosting/raw/master/98bar.lw9claato.webp)
+
+![RetroWin Windows 98 classic single-column Start menu on Mac](https://github.com/a1245582339/picx-images-hosting/raw/master/98menu.4n88qzee6k.webp)
 
 ## Windows XP Theme
 
-![RetroWin Windows XP style taskbar on macOS](https://github.com/a1245582339/picx-images-hosting/raw/master/xpbar.99tvrocxu7.webp)
+Recreates the glossy Luna blue taskbar bar, green rounded **start** button, bright blue system tray, and XP's signature two-column Start menu pairing pinned/recent apps on the left with user folders and system controls on the right.
 
-![RetroWin Windows XP start menu on Mac](https://github.com/a1245582339/picx-images-hosting/raw/master/xp-menu.2yyvtso40f.webp)
+![RetroWin Windows XP Luna blue taskbar and green Start button on macOS](https://github.com/a1245582339/picx-images-hosting/raw/master/xpbar.99tvrocxu7.webp)
+
+![RetroWin Windows XP two-column Start menu on Mac](https://github.com/a1245582339/picx-images-hosting/raw/master/xp-menu.2yyvtso40f.webp)
 
 ## Windows 7 Theme
 
-![RetroWin Windows 7 style taskbar on macOS](https://github.com/a1245582339/picx-images-hosting/raw/master/7bar.2vf9w2v1aj.webp)
+Translucent Aero glass taskbar with glowing orb Start button, wide icon-first superbar buttons, Aero-styled right-click Jump Lists for recent documents, and an integrated instant-search Start menu.
 
-![RetroWin Windows 7 start menu on Mac](https://github.com/a1245582339/picx-images-hosting/raw/master/7menu.5j4q6fo2mk.webp)
+![RetroWin Windows 7 Aero glass taskbar on macOS](https://github.com/a1245582339/picx-images-hosting/raw/master/7bar.2vf9w2v1aj.webp)
+
+![RetroWin Windows 7 Aero Start menu with app search on Mac](https://github.com/a1245582339/picx-images-hosting/raw/master/7menu.5j4q6fo2mk.webp)
 
 ## Windows 8.1 Theme
 
-![RetroWin Windows 8.1 style taskbar on macOS](https://github.com/a1245582339/picx-images-hosting/raw/master/81bar.eeb244f.webp)
+Crisp flat Metro/Modern dark taskbar paired with a full Windows 8.1 tile-style Start screen overlay for launching pinned macOS applications and searching your app catalog.
 
-![RetroWin Windows 8.1 Start screen on Mac](https://github.com/a1245582339/picx-images-hosting/raw/master/81menu.webp)
+![RetroWin Windows 8.1 flat dark taskbar on macOS](https://github.com/a1245582339/picx-images-hosting/raw/master/81bar.eeb244f.webp)
+
+![RetroWin Windows 8.1 tile Start screen on Mac](https://github.com/a1245582339/picx-images-hosting/raw/master/81menu.webp)
 
 ## Windows 10 Theme
 
-![RetroWin Windows 10 style taskbar on macOS](https://github.com/a1245582339/picx-images-hosting/raw/master/ScreenShot_2026-02-24_144429_819.5q7ybtkxz9.webp)
+Features acrylic translucency, light/dark/accent color customization, an optional **taskbar Search box or Search icon** with live flyout results, and a **Task View button** that triggers macOS Mission Control.
 
-![RetroWin Windows 10 start menu on Mac](https://github.com/a1245582339/picx-images-hosting/raw/master/ScreenShot_2026-02-24_144447_291.6f17vu8gzq.webp)
+![RetroWin Windows 10 taskbar with search box and Task View on macOS](https://github.com/a1245582339/picx-images-hosting/raw/master/ScreenShot_2026-02-24_144429_819.5q7ybtkxz9.webp)
+
+![RetroWin Windows 10 Start menu with pinned tiles on Mac](https://github.com/a1245582339/picx-images-hosting/raw/master/ScreenShot_2026-02-24_144447_291.6f17vu8gzq.webp)
 
 ## Windows 11 Theme
 
-![RetroWin Windows 11 style taskbar on macOS](https://github.com/a1245582339/picx-images-hosting/raw/master/11bar.webp)
+Supports **Centered or Left taskbar alignment**, raised mica buttons with focus/alert pills, right-click `Win + X` power menu on Start, pinned + recommended Start menu with search, and a full **Windows 11 Quick Settings flyout** (Wi-Fi, Bluetooth, Focus, Night Shift, Brightness, Volume, and live Battery level).
 
-![RetroWin Windows 11 start menu on Mac](https://github.com/a1245582339/picx-images-hosting/raw/master/11menu.webp)
+![RetroWin Windows 11 centered mica taskbar on macOS](https://github.com/a1245582339/picx-images-hosting/raw/master/11bar.webp)
 
-## RetroWin Settings
+![RetroWin Windows 11 centered Start menu on Mac](https://github.com/a1245582339/picx-images-hosting/raw/master/11menu.webp)
 
-![RetroWin general settings - display and auto-hide options](https://github.com/a1245582339/picx-images-hosting/raw/master/ScreenShot_2026-02-24_150321_596.8s3ud2crc4.webp)
+## RetroWin Settings Panels
 
-![RetroWin general settings - window preview and update options](https://github.com/a1245582339/picx-images-hosting/raw/master/ScreenShot_2026-02-24_150430_901.51eortnw4l.webp)
+Configure UI language, default Terminal app, active displays, **Auto-Hide**, **50%–200% scaling**, **window hover previews**, per-app **Follow Window / Merge Windows / Title Display** rules, and custom system tray icons.
 
-![RetroWin theme settings - switch between retro Windows themes](https://github.com/a1245582339/picx-images-hosting/raw/master/Theme-settings-all.webp)
+![RetroWin General Settings - multi-monitor selection, auto-hide, and scaling](https://github.com/a1245582339/picx-images-hosting/raw/master/ScreenShot_2026-02-24_150321_596.8s3ud2crc4.webp)
 
-![RetroWin taskbar settings - per-app window management](https://github.com/a1245582339/picx-images-hosting/raw/master/ScreenShot_2026-02-24_150516_368.1hsr20l6cn.webp)
+![RetroWin General Settings - window hover preview, Sparkle updates, and launch at login](https://github.com/a1245582339/picx-images-hosting/raw/master/ScreenShot_2026-02-24_150430_901.51eortnw4l.webp)
 
-![RetroWin system tray settings - customize tray icons](https://github.com/a1245582339/picx-images-hosting/raw/master/ScreenShot_2026-02-24_150521_624.4g515itfu0.webp)
+![RetroWin Theme Settings - switch instantly between Windows 98, XP, 7, 8.1, 10, and 11](https://github.com/a1245582339/picx-images-hosting/raw/master/Theme-settings-all.webp)
+
+![RetroWin Taskbar Settings - per-app Follow Window, Merge/Expand, and Title Display controls](https://github.com/a1245582339/picx-images-hosting/raw/master/ScreenShot_2026-02-24_150516_368.1hsr20l6cn.webp)
+
+![RetroWin System Tray Settings - toggle clock, volume, input method, and running app icons](https://github.com/a1245582339/picx-images-hosting/raw/master/ScreenShot_2026-02-24_150521_624.4g515itfu0.webp)

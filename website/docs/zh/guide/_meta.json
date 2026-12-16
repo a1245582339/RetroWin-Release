@@ -6,28 +6,38 @@
   },
   {
     "type": "file",
-    "name": "screenshots",
-    "label": "截图展示"
+    "name": "comparison",
+    "label": "与 Dock / 同类对比"
   },
   {
     "type": "file",
-    "name": "wallpapers",
-    "label": "经典壁纸"
+    "name": "screenshots",
+    "label": "截图与主题详解"
   },
   {
     "type": "file",
     "name": "installation",
-    "label": "安装指南"
+    "label": "安装与卸载"
   },
   {
     "type": "file",
     "name": "pricing",
-    "label": "购买许可证"
+    "label": "价格与许可证"
+  },
+  {
+    "type": "file",
+    "name": "changelog",
+    "label": "更新日志"
   },
   {
     "type": "file",
     "name": "faq",
     "label": "常见问题"
+  },
+  {
+    "type": "file",
+    "name": "wallpapers",
+    "label": "经典壁纸"
   },
   {
     "type": "file",

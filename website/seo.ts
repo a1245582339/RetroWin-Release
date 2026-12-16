@@ -1,37 +1,98 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+
+interface VersionMeta {
+  version: string;
+  releaseDate: string;
+  minMacOS: string;
+}
+
+function loadVersionMeta(): VersionMeta {
+  try {
+    const raw = fs.readFileSync(path.join(__dirname, 'version.json'), 'utf8');
+    const parsed = JSON.parse(raw) as Partial<VersionMeta>;
+    return {
+      version: parsed.version || '1.4.23',
+      releaseDate: parsed.releaseDate || '2026-12-16',
+      minMacOS: parsed.minMacOS || '15.0',
+    };
+  } catch {
+    return {
+      version: '1.4.23',
+      releaseDate: '2026-12-16',
+      minMacOS: '15.0',
+    };
+  }
+}
+
+export const VERSION_META = loadVersionMeta();
 export const SITE_URL = 'https://retrowin.de5.net';
-export const SITE_ICON =
-  'https://github.com/a1245582339/picx-images-hosting/raw/master/icon1024.lw9clfrxq.webp';
-export const OG_IMAGE =
-  'https://github.com/a1245582339/picx-images-hosting/raw/master/xpbar.99tvrocxu7.webp';
+export const FAVICON_ICO = `${SITE_URL}/favicon.ico`;
+export const APPLE_TOUCH_ICON = `${SITE_URL}/apple-touch-icon.png`;
+export const SITE_ICON = `${SITE_URL}/icon-512.png`;
+export const OG_IMAGE = `${SITE_URL}/og-card.png`;
+export const GITHUB_RELEASE_REPO = 'https://github.com/a1245582339/RetroWin-Release';
+export const GITHUB_RELEASES_URL = `${GITHUB_RELEASE_REPO}/releases`;
 
 export const EN_KEYWORDS =
-  'RetroWin, Windows taskbar macOS, Windows 98 taskbar Mac, Windows XP taskbar Mac, Windows 7 taskbar, Windows 10 taskbar Mac, Windows 11 taskbar Mac, macOS customization, retro UI, Mac start menu, desktop customization';
+  'RetroWin, Windows taskbar for macOS, macOS Windows taskbar, Mac Dock alternative, Windows 98 taskbar Mac, Windows XP taskbar Mac, Windows 7 taskbar Mac, Windows 10 taskbar Mac, Windows 11 taskbar Mac, Mac Start menu, uncombine windows macOS, window hover preview Mac, uBar alternative, macOS Sequoia taskbar, macOS Tahoe taskbar';
 
 export const ZH_KEYWORDS =
-  'RetroWin, Mac 任务栏, macOS 任务栏, Windows 任务栏 Mac, Mac 开始菜单, 复古任务栏, macOS 桌面美化, Windows 98 任务栏, Windows XP 任务栏, Windows 7 任务栏, Windows 10 任务栏, Windows 11 任务栏';
+  'RetroWin, Mac 任务栏, macOS 任务栏, Mac Windows 风格任务栏, macOS Dock 替代, Windows 转 Mac 任务栏, Mac 开始菜单, Mac 窗口悬浮预览, Mac 窗口不合并, 复古任务栏, macOS 桌面美化, Windows 98 任务栏, Windows XP 任务栏, Windows 7 任务栏, Windows 10 任务栏, Windows 11 任务栏, uBar 替代';
+
+const EN_PAGE_KEYWORDS: Record<string, string> = {
+  '/': EN_KEYWORDS,
+  '/guide/':
+    'RetroWin documentation, macOS Windows taskbar guide, install RetroWin, Mac taskbar comparison, RetroWin Pro license, RetroWin changelog',
+  '/guide/comparison':
+    'macOS Windows taskbar comparison, RetroWin vs macOS Dock, RetroWin vs uBar, RetroWin vs Taskbar macOS, RetroWin vs Winstripe, OpenTaskbar alternative, Mac Dock replacement',
+  '/guide/screenshots':
+    'RetroWin screenshots, Windows 98 taskbar on Mac, Windows XP Start menu on Mac, Windows 7 Aero taskbar macOS, Windows 10 search taskbar Mac, Windows 11 centered taskbar macOS',
+  '/guide/wallpapers':
+    'classic Windows wallpapers for Mac, Windows XP Bliss wallpaper, Windows 98 Clouds wallpaper, Windows 7 Aero wallpaper, Windows 11 Bloom wallpaper',
+  '/guide/installation':
+    'download RetroWin DMG, install RetroWin macOS 15 Sequoia, macOS Tahoe taskbar, Gatekeeper Open Anyway, macOS Accessibility permission taskbar, uninstall RetroWin',
+  '/guide/pricing':
+    'RetroWin pricing, RetroWin Pro license, lifetime Mac taskbar app, WeChat Pay, Alipay, PayPal Mac utility, transfer license Mac',
+  '/guide/changelog':
+    'RetroWin changelog, RetroWin release notes, RetroWin latest version, Sparkle updates macOS taskbar',
+  '/guide/faq':
+    'RetroWin FAQ, Mac app damaged Gatekeeper xattr, macOS Accessibility permission, taskbar auto-hide Mac, multiple monitors taskbar macOS, transfer RetroWin license',
+  '/guide/contact':
+    'RetroWin support, RetroWin contact email, license key activation help, GitHub Issues RetroWin',
+};
 
 const ZH_PAGE_KEYWORDS: Record<string, string> = {
   '/zh/': ZH_KEYWORDS,
-  '/zh/guide/': 'RetroWin 指南, Mac 任务栏教程, RetroWin 安装, RetroWin 截图, RetroWin 价格',
+  '/zh/guide/':
+    'RetroWin 使用指南, Mac Windows 任务栏教程, RetroWin 安装, Mac Dock 替代对比, RetroWin 价格, RetroWin 更新日志',
+  '/zh/guide/comparison':
+    'macOS Windows 风格任务栏对比, RetroWin 对比原生 Dock, RetroWin 对比 uBar, Taskbar macOS 对比, Winstripe 对比, Windows 转 Mac 必装工具, Mac 多窗口平铺切换',
   '/zh/guide/screenshots':
-    'RetroWin 截图, Mac Windows 任务栏截图, Windows 98 任务栏 Mac, Windows XP 开始菜单 Mac, Windows 11 任务栏 macOS',
+    'RetroWin 截图, Mac Windows 任务栏效果, Windows 98 任务栏 Mac, Windows XP 双栏开始菜单 Mac, Windows 7 任务栏 macOS, Windows 11 居中任务栏与快捷设置',
   '/zh/guide/wallpapers':
-    'Windows 经典壁纸, Windows XP 壁纸, Bliss 壁纸, Windows 98 白云壁纸, Mac 复古桌面壁纸',
+    'Windows 经典壁纸下载, Windows XP Bliss 蓝天白云壁纸, Windows 98 白云壁纸, Windows 7 默认壁纸, Windows 11 Bloom 壁纸, Mac 复古桌面壁纸',
   '/zh/guide/installation':
-    'RetroWin 下载, RetroWin 安装, Mac 任务栏安装, DMG 安装, Gatekeeper 仍要打开, macOS 辅助功能',
+    'RetroWin 下载, RetroWin DMG 安装, macOS 15 Sequoia 任务栏, macOS 26 Tahoe 兼容, Gatekeeper 已损坏仍要打开, macOS 辅助功能权限, RetroWin 卸载方法',
   '/zh/guide/pricing':
-    'RetroWin 价格, RetroWin 许可证, RetroWin Pro, 免费任务栏 Mac, 微信支付, 支付宝',
+    'RetroWin 价格, RetroWin Pro 许可证, ¥8.8 买断 Mac 软件, 换电脑解绑迁移许可证, 微信支付, 支付宝, PayPal',
+  '/zh/guide/changelog':
+    'RetroWin 更新日志, RetroWin 最新版本, RetroWin 发布记录, Sparkle 自动更新',
   '/zh/guide/faq':
-    'RetroWin 常见问题, Mac 任务栏无法打开, 辅助功能权限, 任务栏自动隐藏, 多显示器任务栏',
-  '/zh/guide/contact': 'RetroWin 联系, RetroWin 客服, 许可证激活, 微信客服, Mac 任务栏支持',
+    'RetroWin 常见问题, Mac 提示应用已损坏 xattr, 辅助功能权限开启, 任务栏自动隐藏, 多显示器独立任务栏, 许可证换机解绑',
+  '/zh/guide/contact':
+    'RetroWin 联系我们, RetroWin 客服微信, 许可证密钥激活支持, GitHub Issues 反馈',
 };
 
 export function keywordsForRoute(routePath: string): string {
-  const path = normalizeRoutePath(routePath);
-  if (isZhRoute(path)) {
-    return ZH_PAGE_KEYWORDS[path] ?? ZH_KEYWORDS;
+  const normalized = normalizeRoutePath(routePath);
+  if (isZhRoute(normalized)) {
+    return ZH_PAGE_KEYWORDS[normalized] ?? ZH_KEYWORDS;
   }
-  return EN_KEYWORDS;
+  return EN_PAGE_KEYWORDS[normalized] ?? EN_KEYWORDS;
 }
 
 export function normalizeRoutePath(routePath: string): string {
@@ -39,179 +100,331 @@ export function normalizeRoutePath(routePath: string): string {
     return '/';
   }
 
-  let path = routePath.replace(/\.html$/, '');
-  if (path.endsWith('/index')) {
-    path = path.slice(0, -'/index'.length) || '/';
+  let clean = routePath.replace(/\.html$/, '');
+  if (clean.endsWith('/index')) {
+    clean = clean.slice(0, -'/index'.length) || '/';
   }
-  if (!path.startsWith('/')) {
-    path = `/${path}`;
+  if (!clean.startsWith('/')) {
+    clean = `/${clean}`;
   }
-  if (path === '/zh') {
+  if (clean === '/zh') {
     return '/zh/';
   }
-  return path;
+  if (clean === '/guide') {
+    return '/guide/';
+  }
+  if (clean === '/zh/guide') {
+    return '/zh/guide/';
+  }
+  return clean;
 }
 
 export function isZhRoute(routePath: string): boolean {
-  const path = normalizeRoutePath(routePath);
-  return path === '/zh/' || path.startsWith('/zh/');
+  const clean = normalizeRoutePath(routePath);
+  return clean === '/zh/' || clean.startsWith('/zh/');
 }
 
 export function toEnPath(routePath: string): string {
-  const path = normalizeRoutePath(routePath);
-  if (!isZhRoute(path)) {
-    return path;
+  const clean = normalizeRoutePath(routePath);
+  if (!isZhRoute(clean)) {
+    return clean;
   }
-  if (path === '/zh/') {
+  if (clean === '/zh/') {
     return '/';
   }
-  return path.replace(/^\/zh/, '') || '/';
+  return clean.replace(/^\/zh/, '') || '/';
 }
 
 export function toZhPath(routePath: string): string {
-  const path = normalizeRoutePath(routePath);
-  if (isZhRoute(path)) {
-    return path;
+  const clean = normalizeRoutePath(routePath);
+  if (isZhRoute(clean)) {
+    return clean;
   }
-  if (path === '/') {
+  if (clean === '/') {
     return '/zh/';
   }
-  return `/zh${path}`;
+  return `/zh${clean}`;
 }
 
 export function absoluteUrl(routePath: string): string {
-  const path = normalizeRoutePath(routePath);
-  return path === '/' ? `${SITE_URL}/` : `${SITE_URL}${path}`;
+  const clean = normalizeRoutePath(routePath);
+  return clean === '/' ? `${SITE_URL}/` : `${SITE_URL}${clean}`;
 }
 
 function jsonLdScript(data: Record<string, unknown>): string {
   return `<script type="application/ld+json">${JSON.stringify(data)}</script>`;
 }
 
-export const softwareJsonLd = jsonLdScript({
-  '@context': 'https://schema.org',
-  '@type': 'SoftwareApplication',
-  name: 'RetroWin',
-  applicationCategory: 'UtilitiesApplication',
-  operatingSystem: 'macOS 15.0 or later',
-  url: SITE_URL,
-  downloadUrl: 'https://github.com/a1245582339/RetroWin-Release/releases',
-  image: SITE_ICON,
-  screenshot: [
-    'https://github.com/a1245582339/picx-images-hosting/raw/master/98bar.lw9claato.webp',
-    'https://github.com/a1245582339/picx-images-hosting/raw/master/xpbar.99tvrocxu7.webp',
-    'https://github.com/a1245582339/picx-images-hosting/raw/master/7bar.2vf9w2v1aj.webp',
-    'https://github.com/a1245582339/picx-images-hosting/raw/master/11bar.webp',
-  ],
-  description:
-    'RetroWin brings the nostalgic Windows 98/XP/7/8.1/10/11 taskbar experience to your Mac. Customize your desktop with retro aesthetics and vintage functionality.',
-  author: {
-    '@type': 'Person',
-    name: 'RetroWin',
-    email: 'zhipeng.0216@qq.com',
-  },
-  offers: [
-    {
-      '@type': 'Offer',
-      name: 'Free',
-      price: '0',
-      priceCurrency: 'CNY',
-    },
-    {
-      '@type': 'Offer',
-      name: 'Pro',
-      price: '8.8',
-      priceCurrency: 'CNY',
-    },
-  ],
-});
+function stripMarkdownToPlainText(md: string): string {
+  return md
+    .replace(/```[\s\S]*?```/g, match => {
+      const inner = match.replace(/^```[^\n]*\n?/, '').replace(/\n?```$/, '').trim();
+      return inner ? ` (${inner}) ` : ' ';
+    })
+    .replace(/\[([^\]]+)\]\(([^)]+)\)/g, '$1')
+    .replace(/\*\*([^*]+)\*\*/g, '$1')
+    .replace(/\*([^*]+)\*/g, '$1')
+    .replace(/`([^`]+)`/g, '$1')
+    .replace(/^\s*[-*]\s+/gm, '• ')
+    .replace(/^\s*\d+\.\s+/gm, '')
+    .replace(/\n{2,}/g, ' ')
+    .replace(/\n/g, ' ')
+    .replace(/\s{2,}/g, ' ')
+    .trim();
+}
 
-export const websiteJsonLd = jsonLdScript({
-  '@context': 'https://schema.org',
-  '@type': 'WebSite',
-  name: 'RetroWin',
-  url: SITE_URL,
-  inLanguage: ['en', 'zh-CN'],
-  description:
-    'Official site for RetroWin, a macOS app that recreates the classic Windows taskbar, Start menu, and system tray.',
-});
+function loadFaqFromMdx(relPath: string): { question: string; answer: string }[] {
+  const fullPath = path.join(__dirname, relPath);
+  if (!fs.existsSync(fullPath)) {
+    return [];
+  }
+  const lines = fs.readFileSync(fullPath, 'utf8').split(/\r?\n/);
+  const items: { question: string; answer: string }[] = [];
+  let currentQ: string | null = null;
+  let answerLines: string[] = [];
 
-const EN_FAQ = [
-  {
-    question: "Why can't RetroWin detect some app windows?",
-    answer:
-      'RetroWin needs Accessibility permission to track windows. Go to System Settings → Privacy & Security → Accessibility and make sure RetroWin is enabled.',
-  },
-  {
-    question: "macOS says the app is damaged or can't be opened.",
-    answer:
-      'Since RetroWin is not distributed through the App Store, macOS Gatekeeper may block it. Go to System Settings → Privacy & Security, find the RetroWin prompt, and click Open Anyway. You can also run xattr -cr /Applications/RetroWin.app in Terminal.',
-  },
-  {
-    question: 'Can I use RetroWin alongside the native macOS Dock?',
-    answer:
-      'Yes. RetroWin runs independently and does not replace or modify the Dock. You can use both at the same time, or hide the Dock via System Settings → Desktop & Dock.',
-  },
-  {
-    question: 'Does RetroWin affect system performance?',
-    answer:
-      'RetroWin is lightweight and uses minimal CPU and memory. Window tracking polls once per second and has negligible impact on performance.',
-  },
-  {
-    question: 'How do I switch themes?',
-    answer:
-      'Right-click the Start button and select Settings, or click Settings in the Start Menu. Go to the Theme tab to switch between Windows 98, Windows XP, Windows 7, Windows 8.1, Windows 10, and Windows 11.',
-  },
-  {
-    question: 'Does it support multiple monitors?',
-    answer:
-      'Yes. You can enable or disable the taskbar on each monitor independently in Settings → General.',
-  },
-  {
-    question: 'Which macOS versions are supported?',
-    answer:
-      'RetroWin requires macOS 15.0 (Sequoia) or later, and supports both Apple Silicon and Intel Macs.',
-  },
-];
+  const flush = () => {
+    if (currentQ) {
+      const plainAnswer = stripMarkdownToPlainText(answerLines.join('\n'));
+      if (plainAnswer) {
+        items.push({ question: currentQ.trim(), answer: plainAnswer });
+      }
+    }
+  };
 
-const ZH_FAQ = [
-  {
-    question: 'RetroWin 无法检测到某些应用的窗口？',
-    answer:
-      'RetroWin 需要辅助功能权限才能追踪窗口。请前往系统设置 → 隐私与安全性 → 辅助功能，确保 RetroWin 已开启。',
-  },
-  {
-    question: 'macOS 提示应用已损坏或无法打开？',
-    answer:
-      '由于 RetroWin 未通过 App Store 分发，macOS Gatekeeper 可能会拦截。请前往系统设置 → 隐私与安全性，找到 RetroWin 的提示并点击「仍要打开」。也可以在终端运行 xattr -cr /Applications/RetroWin.app。',
-  },
-  {
-    question: 'RetroWin 可以和 macOS 原生 Dock 同时使用吗？',
-    answer:
-      '可以。RetroWin 独立运行，不会替换或修改 Dock。你可以同时使用两者，也可以通过系统设置隐藏 Dock。',
-  },
-  {
-    question: 'RetroWin 会影响系统性能吗？',
-    answer:
-      'RetroWin 非常轻量，CPU 和内存占用极低。窗口追踪每秒轮询一次，对性能几乎没有影响。',
-  },
-  {
-    question: '如何切换主题？',
-    answer:
-      '右键点击开始按钮选择设置，或在开始菜单中点击设置，进入主题标签页即可在 Windows 98、Windows XP、Windows 7、Windows 8.1、Windows 10 和 Windows 11 之间切换。',
-  },
-  {
-    question: '支持多显示器吗？',
-    answer: '支持。你可以在设置 → 通用中为每个显示器独立开启或关闭任务栏。',
-  },
-  {
-    question: '支持哪些 macOS 版本？',
-    answer: 'RetroWin 需要 macOS 15.0（Sequoia）或更高版本，支持 Apple Silicon 和 Intel Mac。',
-  },
-];
+  for (const line of lines) {
+    if (line.startsWith('## ')) {
+      flush();
+      currentQ = line.slice(3);
+      answerLines = [];
+    } else if (currentQ !== null) {
+      answerLines.push(line);
+    }
+  }
+  flush();
+  return items;
+}
 
-function faqSchema(items: { question: string; answer: string }[]): Record<string, unknown> {
+const BREADCRUMB_LABELS_EN: Record<string, string> = {
+  '/guide/': 'Guide',
+  '/guide/comparison': 'Comparison',
+  '/guide/screenshots': 'Screenshots',
+  '/guide/wallpapers': 'Wallpapers',
+  '/guide/installation': 'Installation',
+  '/guide/pricing': 'Pricing',
+  '/guide/changelog': 'Changelog',
+  '/guide/faq': 'FAQ',
+  '/guide/contact': 'Contact',
+};
+
+const BREADCRUMB_LABELS_ZH: Record<string, string> = {
+  '/zh/guide/': '指南',
+  '/zh/guide/comparison': '功能与同类对比',
+  '/zh/guide/screenshots': '截图展示',
+  '/zh/guide/wallpapers': '经典壁纸',
+  '/zh/guide/installation': '安装指南',
+  '/zh/guide/pricing': '购买许可证',
+  '/zh/guide/changelog': '更新日志',
+  '/zh/guide/faq': '常见问题',
+  '/zh/guide/contact': '联系我们',
+};
+
+const PRODUCT_INTENT_EN_PATHS = new Set([
+  '/',
+  '/guide/',
+  '/guide/comparison',
+  '/guide/screenshots',
+  '/guide/installation',
+  '/guide/pricing',
+  '/guide/changelog',
+]);
+
+function buildOrganizationNode(): Record<string, unknown> {
   return {
+    '@type': 'Organization',
+    '@id': `${SITE_URL}/#organization`,
+    name: 'RetroWin',
+    url: `${SITE_URL}/`,
+    logo: {
+      '@type': 'ImageObject',
+      url: SITE_ICON,
+      width: 512,
+      height: 512,
+    },
+    email: 'zhipeng.0216@qq.com',
+    sameAs: [GITHUB_RELEASE_REPO],
+  };
+}
+
+function buildWebsiteNode(isZh: boolean): Record<string, unknown> {
+  return {
+    '@type': 'WebSite',
+    '@id': `${SITE_URL}/#website`,
+    name: 'RetroWin',
+    alternateName: isZh
+      ? 'RetroWin macOS 经典 Windows 任务栏'
+      : 'RetroWin Windows Taskbar for macOS',
+    url: `${SITE_URL}/`,
+    inLanguage: ['en', 'zh-CN'],
+    publisher: { '@id': `${SITE_URL}/#organization` },
+    description: isZh
+      ? 'RetroWin 官方网站：在 macOS 上像素级重现 Windows 98/XP/7/8.1/10/11 任务栏、开始菜单、窗口预览与系统托盘的原生效能工具。'
+      : 'Official site for RetroWin, a native macOS desktop utility that recreates the Windows 98, XP, 7, 8.1, 10, and 11 taskbar, Start menu, window previews, and system tray.',
+  };
+}
+
+function buildSoftwareNode(isZh: boolean): Record<string, unknown> {
+  return {
+    '@type': 'SoftwareApplication',
+    '@id': `${SITE_URL}/#software`,
+    name: 'RetroWin',
+    applicationCategory: 'DesktopEnhancementApplication',
+    applicationSubCategory: isZh ? 'macOS 任务栏与窗口管理工具' : 'macOS Taskbar & Window Manager',
+    operatingSystem: `macOS ${VERSION_META.minMacOS} (Sequoia) or later (Apple Silicon & Intel)`,
+    softwareVersion: VERSION_META.version,
+    dateModified: VERSION_META.releaseDate,
+    inLanguage: ['en', 'zh-Hans', 'zh-Hant', 'ja', 'ko', 'fr'],
+    url: isZh ? `${SITE_URL}/zh/` : `${SITE_URL}/`,
+    downloadUrl: GITHUB_RELEASES_URL,
+    releaseNotes: isZh ? `${SITE_URL}/zh/guide/changelog` : `${SITE_URL}/guide/changelog`,
+    image: SITE_ICON,
+    screenshot: [
+      'https://github.com/a1245582339/picx-images-hosting/raw/master/98bar.lw9claato.webp',
+      'https://github.com/a1245582339/picx-images-hosting/raw/master/xpbar.99tvrocxu7.webp',
+      'https://github.com/a1245582339/picx-images-hosting/raw/master/7bar.2vf9w2v1aj.webp',
+      'https://github.com/a1245582339/picx-images-hosting/raw/master/11bar.webp',
+    ],
+    description: isZh
+      ? '基于 Swift 与 AppKit 开发的原生 macOS 桌面任务栏应用（非虚拟机或 Windows 模拟器）。在 Mac 上还原 Windows 98、XP、7、8.1、10、11 任务栏、开始菜单、跳转列表、单窗口平铺标签、悬浮预览与系统托盘，与原生 Dock 独立共存。'
+      : 'Native Swift and AppKit macOS taskbar utility (not a virtual machine or Windows emulator). Recreates the Windows 98, XP, 7, 8.1, 10, and 11 taskbar, Start menu, Jump Lists, uncombined window buttons, hover previews, and system tray alongside the native macOS Dock.',
+    featureList: isZh
+      ? [
+          '六代经典主题：Windows 98、Windows XP、Windows 7、Windows 8.1、Windows 10、Windows 11',
+          '独立开始菜单、右键跳转列表（Jump List）、Win10 搜索框/任务视图、Win11 快捷设置面板',
+          '多显示器独立任务栏配置与自动留白防遮挡',
+          '按窗口独立展开按钮、显示窗口标题、点击激活/隐藏、鼠标悬停窗口实时缩略图预览',
+          '应用角标与通知中心横幅橙色闪烁提醒',
+          '与 macOS 原生程序坞（Dock）无侵入共存，不修改系统文件',
+        ]
+      : [
+          'Six era-accurate themes: Windows 98, Windows XP, Windows 7, Windows 8.1, Windows 10, and Windows 11',
+          'Era-specific Start menus, right-click Jump Lists, Win10 Search box & Task View, and Win11 Quick Settings flyout',
+          'Independent multi-monitor taskbars with automatic window overlap protection',
+          'Uncombined per-window taskbar buttons, window titles, click-to-toggle visibility, and live hover window previews',
+          'Orange taskbar flashing alerts for macOS app badges and Notification Center banners',
+          'Runs cleanly in user space alongside the native macOS Dock without modifying system files',
+        ],
+    author: { '@id': `${SITE_URL}/#organization` },
+    publisher: { '@id': `${SITE_URL}/#organization` },
+    sameAs: [GITHUB_RELEASE_REPO],
+    offers: [
+      {
+        '@type': 'Offer',
+        name: isZh ? '免费版（核心功能永久免费）' : 'Free (Core features free forever)',
+        price: '0',
+        priceCurrency: 'CNY',
+        availability: 'https://schema.org/InStock',
+        url: GITHUB_RELEASES_URL,
+      },
+      {
+        '@type': 'Offer',
+        name: isZh ? 'Pro 版（一次性买断终身许可证）' : 'Pro (One-time lifetime license, ~1.20 USD)',
+        price: '8.8',
+        priceCurrency: 'CNY',
+        availability: 'https://schema.org/InStock',
+        url: isZh ? `${SITE_URL}/zh/guide/pricing` : `${SITE_URL}/guide/pricing`,
+      },
+    ],
+  };
+}
+
+function buildBreadcrumbNode(cleanPath: string, isZh: boolean): Record<string, unknown> | null {
+  const labels = isZh ? BREADCRUMB_LABELS_ZH : BREADCRUMB_LABELS_EN;
+  const label = labels[cleanPath];
+  if (!label) {
+    return null;
+  }
+
+  const homeItem = {
+    '@type': 'ListItem',
+    position: 1,
+    name: 'RetroWin',
+    item: isZh ? `${SITE_URL}/zh/` : `${SITE_URL}/`,
+  };
+  const guideRoot = isZh ? '/zh/guide/' : '/guide/';
+
+  if (cleanPath === guideRoot) {
+    return {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        homeItem,
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: label,
+          item: absoluteUrl(cleanPath),
+        },
+      ],
+    };
+  }
+
+  return {
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      homeItem,
+      {
+        '@type': 'ListItem',
+        position: 2,
+        name: labels[guideRoot],
+        item: absoluteUrl(guideRoot),
+      },
+      {
+        '@type': 'ListItem',
+        position: 3,
+        name: label,
+        item: absoluteUrl(cleanPath),
+      },
+    ],
+  };
+}
+
+export function entityGraphJsonLd(routePath: string): string {
+  const clean = normalizeRoutePath(routePath);
+  const isZh = isZhRoute(clean);
+  const enEquivalent = toEnPath(clean);
+
+  const graph: Record<string, unknown>[] = [
+    buildOrganizationNode(),
+    buildWebsiteNode(isZh),
+  ];
+
+  if (PRODUCT_INTENT_EN_PATHS.has(enEquivalent)) {
+    graph.push(buildSoftwareNode(isZh));
+  }
+
+  const breadcrumb = buildBreadcrumbNode(clean, isZh);
+  if (breadcrumb) {
+    graph.push(breadcrumb);
+  }
+
+  return jsonLdScript({
+    '@context': 'https://schema.org',
+    '@graph': graph,
+  });
+}
+
+export function faqJsonLd(routePath: string): string | undefined {
+  const clean = normalizeRoutePath(routePath);
+  let items: { question: string; answer: string }[] = [];
+  if (clean === '/guide/faq') {
+    items = loadFaqFromMdx('docs/en/guide/_faq.mdx');
+  } else if (clean === '/zh/guide/faq') {
+    items = loadFaqFromMdx('docs/zh/guide/_faq.mdx');
+  }
+  if (items.length === 0) {
+    return undefined;
+  }
+  return jsonLdScript({
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
     mainEntity: items.map(item => ({
@@ -222,17 +435,5 @@ function faqSchema(items: { question: string; answer: string }[]): Record<string
         text: item.answer,
       },
     })),
-  };
+  });
 }
-
-export function faqJsonLd(routePath: string): string | undefined {
-  const path = normalizeRoutePath(routePath);
-  if (path === '/guide/faq') {
-    return jsonLdScript(faqSchema(EN_FAQ));
-  }
-  if (path === '/zh/guide/faq') {
-    return jsonLdScript(faqSchema(ZH_FAQ));
-  }
-  return undefined;
-}
-
