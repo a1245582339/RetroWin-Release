@@ -23,8 +23,8 @@ const ROUTE_PAIRS = [
     images: [
       {
         loc: `${SITE_URL}/og-card.png`,
-        titleEn: 'RetroWin classic Windows 98, XP, 7, 8.1, 10, and 11 taskbar on macOS',
-        titleZh: 'RetroWin 在 macOS 上还原 Windows 98/XP/7/8.1/10/11 经典任务栏',
+        titleEn: 'RetroWin modern Windows 11, 10 and classic 7, XP, 98, 8.1 taskbar on macOS',
+        titleZh: 'RetroWin macOS 现代 Windows 11/10 任务栏与多窗口管理工具（内置 Win7/XP/98/8.1）',
       },
     ],
   },
@@ -53,14 +53,14 @@ const ROUTE_PAIRS = [
     priority: '0.85',
     images: [
       {
-        loc: 'https://github.com/a1245582339/picx-images-hosting/raw/master/98bar.lw9claato.webp',
-        titleEn: 'RetroWin Windows 98 style taskbar on macOS',
-        titleZh: 'RetroWin Windows 98 风格任务栏（macOS）',
+        loc: 'https://github.com/a1245582339/picx-images-hosting/raw/master/11bar.webp',
+        titleEn: 'RetroWin Windows 11 centered modern taskbar on macOS',
+        titleZh: 'RetroWin Windows 11 居中现代任务栏（macOS）',
       },
       {
-        loc: 'https://github.com/a1245582339/picx-images-hosting/raw/master/xpbar.99tvrocxu7.webp',
-        titleEn: 'RetroWin Windows XP Luna taskbar on macOS',
-        titleZh: 'RetroWin Windows XP 经典任务栏（macOS）',
+        loc: 'https://github.com/a1245582339/picx-images-hosting/raw/master/ScreenShot_2026-02-24_144429_819.5q7ybtkxz9.webp',
+        titleEn: 'RetroWin Windows 10 modern taskbar with search box on macOS',
+        titleZh: 'RetroWin Windows 10 现代任务栏与搜索框（macOS）',
       },
       {
         loc: 'https://github.com/a1245582339/picx-images-hosting/raw/master/7bar.2vf9w2v1aj.webp',
@@ -68,19 +68,19 @@ const ROUTE_PAIRS = [
         titleZh: 'RetroWin Windows 7 Aero 任务栏（macOS）',
       },
       {
+        loc: 'https://github.com/a1245582339/picx-images-hosting/raw/master/xpbar.99tvrocxu7.webp',
+        titleEn: 'RetroWin Windows XP Luna taskbar on macOS',
+        titleZh: 'RetroWin Windows XP 经典任务栏（macOS）',
+      },
+      {
+        loc: 'https://github.com/a1245582339/picx-images-hosting/raw/master/98bar.lw9claato.webp',
+        titleEn: 'RetroWin Windows 98 style taskbar on macOS',
+        titleZh: 'RetroWin Windows 98 风格任务栏（macOS）',
+      },
+      {
         loc: 'https://github.com/a1245582339/picx-images-hosting/raw/master/81bar.eeb244f.webp',
         titleEn: 'RetroWin Windows 8.1 taskbar on macOS',
         titleZh: 'RetroWin Windows 8.1 风格任务栏（macOS）',
-      },
-      {
-        loc: 'https://github.com/a1245582339/picx-images-hosting/raw/master/ScreenShot_2026-02-24_144429_819.5q7ybtkxz9.webp',
-        titleEn: 'RetroWin Windows 10 taskbar with search box on macOS',
-        titleZh: 'RetroWin Windows 10 任务栏与搜索框（macOS）',
-      },
-      {
-        loc: 'https://github.com/a1245582339/picx-images-hosting/raw/master/11bar.webp',
-        titleEn: 'RetroWin Windows 11 centered taskbar on macOS',
-        titleZh: 'RetroWin Windows 11 居中任务栏（macOS）',
       },
     ],
   },

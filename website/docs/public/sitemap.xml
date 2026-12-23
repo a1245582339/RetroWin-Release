@@ -4,7 +4,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://retrowin.de5.net/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://retrowin.de5.net/" />
@@ -12,12 +12,12 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://retrowin.de5.net/" />
     <image:image>
       <image:loc>https://retrowin.de5.net/og-card.png</image:loc>
-      <image:title>RetroWin classic Windows 98, XP, 7, 8.1, 10, and 11 taskbar on macOS</image:title>
+      <image:title>RetroWin modern Windows 11, 10 and classic 7, XP, 98, 8.1 taskbar on macOS</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://retrowin.de5.net/zh/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://retrowin.de5.net/" />
@@ -25,12 +25,12 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://retrowin.de5.net/" />
     <image:image>
       <image:loc>https://retrowin.de5.net/og-card.png</image:loc>
-      <image:title>RetroWin 在 macOS 上还原 Windows 98/XP/7/8.1/10/11 经典任务栏</image:title>
+      <image:title>RetroWin macOS 现代 Windows 11/10 任务栏与多窗口管理工具（内置 Win7/XP/98/8.1）</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://retrowin.de5.net/guide/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://retrowin.de5.net/guide/" />
@@ -39,7 +39,7 @@
   </url>
   <url>
     <loc>https://retrowin.de5.net/zh/guide/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://retrowin.de5.net/guide/" />
@@ -48,7 +48,7 @@
   </url>
   <url>
     <loc>https://retrowin.de5.net/guide/comparison</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://retrowin.de5.net/guide/comparison" />
@@ -57,7 +57,7 @@
   </url>
   <url>
     <loc>https://retrowin.de5.net/zh/guide/comparison</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://retrowin.de5.net/guide/comparison" />
@@ -66,68 +66,68 @@
   </url>
   <url>
     <loc>https://retrowin.de5.net/guide/screenshots</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://retrowin.de5.net/guide/screenshots" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://retrowin.de5.net/zh/guide/screenshots" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://retrowin.de5.net/guide/screenshots" />
     <image:image>
-      <image:loc>https://github.com/a1245582339/picx-images-hosting/raw/master/98bar.lw9claato.webp</image:loc>
-      <image:title>RetroWin Windows 98 style taskbar on macOS</image:title>
+      <image:loc>https://github.com/a1245582339/picx-images-hosting/raw/master/11bar.webp</image:loc>
+      <image:title>RetroWin Windows 11 centered modern taskbar on macOS</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://github.com/a1245582339/picx-images-hosting/raw/master/xpbar.99tvrocxu7.webp</image:loc>
-      <image:title>RetroWin Windows XP Luna taskbar on macOS</image:title>
+      <image:loc>https://github.com/a1245582339/picx-images-hosting/raw/master/ScreenShot_2026-02-24_144429_819.5q7ybtkxz9.webp</image:loc>
+      <image:title>RetroWin Windows 10 modern taskbar with search box on macOS</image:title>
     </image:image>
     <image:image>
       <image:loc>https://github.com/a1245582339/picx-images-hosting/raw/master/7bar.2vf9w2v1aj.webp</image:loc>
       <image:title>RetroWin Windows 7 Aero taskbar on macOS</image:title>
     </image:image>
     <image:image>
+      <image:loc>https://github.com/a1245582339/picx-images-hosting/raw/master/xpbar.99tvrocxu7.webp</image:loc>
+      <image:title>RetroWin Windows XP Luna taskbar on macOS</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://github.com/a1245582339/picx-images-hosting/raw/master/98bar.lw9claato.webp</image:loc>
+      <image:title>RetroWin Windows 98 style taskbar on macOS</image:title>
+    </image:image>
+    <image:image>
       <image:loc>https://github.com/a1245582339/picx-images-hosting/raw/master/81bar.eeb244f.webp</image:loc>
       <image:title>RetroWin Windows 8.1 taskbar on macOS</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://github.com/a1245582339/picx-images-hosting/raw/master/ScreenShot_2026-02-24_144429_819.5q7ybtkxz9.webp</image:loc>
-      <image:title>RetroWin Windows 10 taskbar with search box on macOS</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://github.com/a1245582339/picx-images-hosting/raw/master/11bar.webp</image:loc>
-      <image:title>RetroWin Windows 11 centered taskbar on macOS</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://retrowin.de5.net/zh/guide/screenshots</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://retrowin.de5.net/guide/screenshots" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://retrowin.de5.net/zh/guide/screenshots" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://retrowin.de5.net/guide/screenshots" />
     <image:image>
-      <image:loc>https://github.com/a1245582339/picx-images-hosting/raw/master/98bar.lw9claato.webp</image:loc>
-      <image:title>RetroWin Windows 98 风格任务栏（macOS）</image:title>
+      <image:loc>https://github.com/a1245582339/picx-images-hosting/raw/master/11bar.webp</image:loc>
+      <image:title>RetroWin Windows 11 居中现代任务栏（macOS）</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://github.com/a1245582339/picx-images-hosting/raw/master/xpbar.99tvrocxu7.webp</image:loc>
-      <image:title>RetroWin Windows XP 经典任务栏（macOS）</image:title>
+      <image:loc>https://github.com/a1245582339/picx-images-hosting/raw/master/ScreenShot_2026-02-24_144429_819.5q7ybtkxz9.webp</image:loc>
+      <image:title>RetroWin Windows 10 现代任务栏与搜索框（macOS）</image:title>
     </image:image>
     <image:image>
       <image:loc>https://github.com/a1245582339/picx-images-hosting/raw/master/7bar.2vf9w2v1aj.webp</image:loc>
       <image:title>RetroWin Windows 7 Aero 任务栏（macOS）</image:title>
     </image:image>
     <image:image>
+      <image:loc>https://github.com/a1245582339/picx-images-hosting/raw/master/xpbar.99tvrocxu7.webp</image:loc>
+      <image:title>RetroWin Windows XP 经典任务栏（macOS）</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://github.com/a1245582339/picx-images-hosting/raw/master/98bar.lw9claato.webp</image:loc>
+      <image:title>RetroWin Windows 98 风格任务栏（macOS）</image:title>
+    </image:image>
+    <image:image>
       <image:loc>https://github.com/a1245582339/picx-images-hosting/raw/master/81bar.eeb244f.webp</image:loc>
       <image:title>RetroWin Windows 8.1 风格任务栏（macOS）</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://github.com/a1245582339/picx-images-hosting/raw/master/ScreenShot_2026-02-24_144429_819.5q7ybtkxz9.webp</image:loc>
-      <image:title>RetroWin Windows 10 任务栏与搜索框（macOS）</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://github.com/a1245582339/picx-images-hosting/raw/master/11bar.webp</image:loc>
-      <image:title>RetroWin Windows 11 居中任务栏（macOS）</image:title>
     </image:image>
   </url>
   <url>
@@ -150,7 +150,7 @@
   </url>
   <url>
     <loc>https://retrowin.de5.net/guide/pricing</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://retrowin.de5.net/guide/pricing" />
@@ -159,7 +159,7 @@
   </url>
   <url>
     <loc>https://retrowin.de5.net/zh/guide/pricing</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://retrowin.de5.net/guide/pricing" />
@@ -186,7 +186,7 @@
   </url>
   <url>
     <loc>https://retrowin.de5.net/guide/faq</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://retrowin.de5.net/guide/faq" />
@@ -195,7 +195,7 @@
   </url>
   <url>
     <loc>https://retrowin.de5.net/zh/guide/faq</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://retrowin.de5.net/guide/faq" />

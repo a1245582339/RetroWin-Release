@@ -1,11 +1,11 @@
 ---
 title: "Pricing – Free vs Pro Lifetime License"
-description: Compare RetroWin Free and Pro for macOS. Core Windows 98–11 themes and Start menus are free forever; unlock auto-hide, scaling, per-window buttons, and hover previews for a one-time ¥8.8 (~$1.20 USD) lifetime license.
+description: Compare RetroWin Free and Pro for macOS. Modern Windows 11/10 and classic Win7/XP/98/8.1 themes are free forever; unlock auto-hide, scaling, per-window buttons, and hover previews for a one-time ¥8.8 (~$1.20 USD) lifetime license — a fraction of uBar or WinBar.
 ---
 
 # Pricing & Pro License
 
-RetroWin offers a **Free tier** and a **Pro lifetime license**. All six Windows themes (98, XP, 7, 8.1, 10, 11), Start menus, Jump Lists, multi-monitor support, app pinning, notification flashing, and the system tray are **free forever**. Upgrading to **Pro** is a **one-time payment of ¥8.8 CNY (≈ \$1.20 USD)** with lifetime updates — no subscriptions.
+RetroWin offers a **Free tier** and a **Pro lifetime license**. All six modern & classic Windows themes (Win11, 10, 7, XP, 98, 8.1), Start menus, Jump Lists, Win11 Quick Settings, multi-monitor support, app pinning, notification flashing, and the system tray are **free forever**. Upgrading to **Pro** is a **one-time payment of ¥8.8 CNY (≈ \$1.20 USD)** with lifetime updates — no subscriptions, and a fraction of uBar (~\$30) or WinBar (\$19.99).
 
 <div style="display: flex; gap: 24px; justify-content: center; flex-wrap: wrap; margin: 40px 0;">
   <div style="border: 1px solid #e0e0e0; border-radius: 12px; padding: 32px 28px; width: 280px; text-align: center; background: var(--rp-c-bg); position: relative;">
@@ -30,7 +30,7 @@ RetroWin offers a **Free tier** and a **Pro lifetime license**. All six Windows 
 
 | Feature | Free | Pro |
 | :--- | :---: | :---: |
-| All 6 Windows Themes (Win98 / XP / 7 / 8.1 / 10 / 11) | ✅ | ✅ |
+| All 6 Modern & Classic Themes (Win11 / 10 / 7 / XP / 98 / 8.1) | ✅ | ✅ |
 | Multi-Monitor Support & Window Overlap Guard | ✅ | ✅ |
 | Window Tracking, Activation & Click-to-Hide/Restore | ✅ | ✅ |
 | Pin Apps to Taskbar & Drag Reordering | ✅ | ✅ |

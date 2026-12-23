@@ -38,29 +38,29 @@ export const GITHUB_RELEASE_REPO = 'https://github.com/a1245582339/RetroWin-Rele
 export const GITHUB_RELEASES_URL = `${GITHUB_RELEASE_REPO}/releases`;
 
 export const EN_KEYWORDS =
-  'RetroWin, Windows taskbar for macOS, macOS Windows taskbar, Mac Dock alternative, Windows 98 taskbar Mac, Windows XP taskbar Mac, Windows 7 taskbar Mac, Windows 10 taskbar Mac, Windows 11 taskbar Mac, Mac Start menu, uncombine windows macOS, window hover preview Mac, uBar alternative, macOS Sequoia taskbar, macOS Tahoe taskbar';
+  'RetroWin, Windows 11 taskbar for macOS, Windows 10 taskbar for macOS, Windows taskbar for macOS, Mac Dock alternative, uBar alternative, WinBar alternative, macOS window manager, uncombine windows macOS, window hover preview Mac, Mac Start menu, macOS Sequoia taskbar, macOS Tahoe taskbar, Windows 7 taskbar Mac, Windows XP taskbar Mac, Windows 98 taskbar Mac';
 
 export const ZH_KEYWORDS =
-  'RetroWin, Mac 任务栏, macOS 任务栏, Mac Windows 风格任务栏, macOS Dock 替代, Windows 转 Mac 任务栏, Mac 开始菜单, Mac 窗口悬浮预览, Mac 窗口不合并, 复古任务栏, macOS 桌面美化, Windows 98 任务栏, Windows XP 任务栏, Windows 7 任务栏, Windows 10 任务栏, Windows 11 任务栏, uBar 替代';
+  'RetroWin, Mac 任务栏, macOS 任务栏, Mac Windows 11 任务栏, Mac Windows 10 任务栏, macOS Dock 替代, uBar 替代, WinBar 替代, Windows 转 Mac 任务栏, Mac 多窗口平铺切换, Mac 窗口不合并, Mac 窗口悬浮预览, Mac 开始菜单, macOS 桌面效率工具, Windows 7 任务栏, Windows XP 任务栏, Windows 98 任务栏';
 
 const EN_PAGE_KEYWORDS: Record<string, string> = {
   '/': EN_KEYWORDS,
   '/guide/':
-    'RetroWin documentation, macOS Windows taskbar guide, install RetroWin, Mac taskbar comparison, RetroWin Pro license, RetroWin changelog',
+    'RetroWin documentation, macOS Windows 11 taskbar guide, install RetroWin, Mac taskbar comparison, uBar WinBar alternative, RetroWin Pro license, RetroWin changelog',
   '/guide/comparison':
-    'macOS Windows taskbar comparison, RetroWin vs macOS Dock, RetroWin vs uBar, RetroWin vs Taskbar macOS, RetroWin vs Winstripe, OpenTaskbar alternative, Mac Dock replacement',
+    'macOS Windows taskbar comparison, RetroWin vs uBar, RetroWin vs WinBar, RetroWin vs macOS Dock, RetroWin vs Taskbar macOS, RetroWin vs Winstripe, OpenTaskbar alternative, Mac Dock replacement',
   '/guide/screenshots':
-    'RetroWin screenshots, Windows 98 taskbar on Mac, Windows XP Start menu on Mac, Windows 7 Aero taskbar macOS, Windows 10 search taskbar Mac, Windows 11 centered taskbar macOS',
+    'RetroWin screenshots, Windows 11 centered taskbar macOS, Windows 10 search taskbar Mac, Windows 7 Aero taskbar macOS, Windows XP Start menu on Mac, Windows 98 taskbar on Mac',
   '/guide/wallpapers':
-    'classic Windows wallpapers for Mac, Windows XP Bliss wallpaper, Windows 98 Clouds wallpaper, Windows 7 Aero wallpaper, Windows 11 Bloom wallpaper',
+    'Windows 11 Bloom wallpaper, Windows 10 wallpaper, Windows 7 Aero wallpaper, Windows XP Bliss wallpaper, Windows 98 Clouds wallpaper, Windows wallpapers for Mac',
   '/guide/installation':
     'download RetroWin DMG, install RetroWin macOS 15 Sequoia, macOS Tahoe taskbar, Gatekeeper Open Anyway, macOS Accessibility permission taskbar, uninstall RetroWin',
   '/guide/pricing':
-    'RetroWin pricing, RetroWin Pro license, lifetime Mac taskbar app, WeChat Pay, Alipay, PayPal Mac utility, transfer license Mac',
+    'RetroWin pricing, RetroWin Pro license, lifetime Mac taskbar app, cheaper than uBar WinBar, WeChat Pay, Alipay, PayPal Mac utility, transfer license Mac',
   '/guide/changelog':
-    'RetroWin changelog, RetroWin release notes, RetroWin latest version, Sparkle updates macOS taskbar',
+    'RetroWin changelog, RetroWin release notes, RetroWin latest version, macOS Tahoe compatibility, Sparkle updates macOS taskbar',
   '/guide/faq':
-    'RetroWin FAQ, Mac app damaged Gatekeeper xattr, macOS Accessibility permission, taskbar auto-hide Mac, multiple monitors taskbar macOS, transfer RetroWin license',
+    'RetroWin FAQ, modern Windows 11 taskbar macOS, RetroWin vs uBar WinBar stability, Mac app damaged Gatekeeper xattr, macOS Accessibility permission, taskbar auto-hide Mac, multiple monitors taskbar macOS, transfer RetroWin license',
   '/guide/contact':
     'RetroWin support, RetroWin contact email, license key activation help, GitHub Issues RetroWin',
 };
@@ -68,21 +68,21 @@ const EN_PAGE_KEYWORDS: Record<string, string> = {
 const ZH_PAGE_KEYWORDS: Record<string, string> = {
   '/zh/': ZH_KEYWORDS,
   '/zh/guide/':
-    'RetroWin 使用指南, Mac Windows 任务栏教程, RetroWin 安装, Mac Dock 替代对比, RetroWin 价格, RetroWin 更新日志',
+    'RetroWin 使用指南, Mac Windows 11 任务栏教程, RetroWin 安装, uBar WinBar 替代对比, RetroWin 价格, RetroWin 更新日志',
   '/zh/guide/comparison':
-    'macOS Windows 风格任务栏对比, RetroWin 对比原生 Dock, RetroWin 对比 uBar, Taskbar macOS 对比, Winstripe 对比, Windows 转 Mac 必装工具, Mac 多窗口平铺切换',
+    'macOS Windows 风格任务栏对比, RetroWin 对比 uBar, RetroWin 对比 WinBar, RetroWin 对比原生 Dock, Taskbar macOS 对比, Winstripe 对比, Windows 转 Mac 必装工具, Mac 多窗口平铺切换',
   '/zh/guide/screenshots':
-    'RetroWin 截图, Mac Windows 任务栏效果, Windows 98 任务栏 Mac, Windows XP 双栏开始菜单 Mac, Windows 7 任务栏 macOS, Windows 11 居中任务栏与快捷设置',
+    'RetroWin 截图, Windows 11 居中任务栏与快捷设置, Windows 10 搜索任务栏 Mac, Windows 7 任务栏 macOS, Windows XP 双栏开始菜单 Mac, Windows 98 任务栏 Mac',
   '/zh/guide/wallpapers':
-    'Windows 经典壁纸下载, Windows XP Bliss 蓝天白云壁纸, Windows 98 白云壁纸, Windows 7 默认壁纸, Windows 11 Bloom 壁纸, Mac 复古桌面壁纸',
+    'Windows 11 Bloom 壁纸, Windows 10 壁纸, Windows 7 默认壁纸, Windows XP Bliss 蓝天白云壁纸, Windows 98 白云壁纸, Windows 原版壁纸下载',
   '/zh/guide/installation':
     'RetroWin 下载, RetroWin DMG 安装, macOS 15 Sequoia 任务栏, macOS 26 Tahoe 兼容, Gatekeeper 已损坏仍要打开, macOS 辅助功能权限, RetroWin 卸载方法',
   '/zh/guide/pricing':
-    'RetroWin 价格, RetroWin Pro 许可证, ¥8.8 买断 Mac 软件, 换电脑解绑迁移许可证, 微信支付, 支付宝, PayPal',
+    'RetroWin 价格, RetroWin Pro 许可证, ¥8.8 买断 Mac 软件, uBar WinBar 平替, 换电脑解绑迁移许可证, 微信支付, 支付宝, PayPal',
   '/zh/guide/changelog':
-    'RetroWin 更新日志, RetroWin 最新版本, RetroWin 发布记录, Sparkle 自动更新',
+    'RetroWin 更新日志, RetroWin 最新版本, macOS 26 Tahoe 适配, RetroWin 发布记录, Sparkle 自动更新',
   '/zh/guide/faq':
-    'RetroWin 常见问题, Mac 提示应用已损坏 xattr, 辅助功能权限开启, 任务栏自动隐藏, 多显示器独立任务栏, 许可证换机解绑',
+    'RetroWin 常见问题, Mac 现代 Win11 任务栏, RetroWin 对比 uBar WinBar 稳定性, Mac 提示应用已损坏 xattr, 辅助功能权限开启, 任务栏自动隐藏, 多显示器独立任务栏, 许可证换机解绑',
   '/zh/guide/contact':
     'RetroWin 联系我们, RetroWin 客服微信, 许可证密钥激活支持, GitHub Issues 反馈',
 };
@@ -262,14 +262,14 @@ function buildWebsiteNode(isZh: boolean): Record<string, unknown> {
     '@id': `${SITE_URL}/#website`,
     name: 'RetroWin',
     alternateName: isZh
-      ? 'RetroWin macOS 经典 Windows 任务栏'
-      : 'RetroWin Windows Taskbar for macOS',
+      ? 'RetroWin macOS Windows 11/10 任务栏与多窗口管理工具'
+      : 'RetroWin Windows 11/10 Taskbar & Window Manager for macOS',
     url: `${SITE_URL}/`,
     inLanguage: ['en', 'zh-CN'],
     publisher: { '@id': `${SITE_URL}/#organization` },
     description: isZh
-      ? 'RetroWin 官方网站：在 macOS 上像素级重现 Windows 98/XP/7/8.1/10/11 任务栏、开始菜单、窗口预览与系统托盘的原生效能工具。'
-      : 'Official site for RetroWin, a native macOS desktop utility that recreates the Windows 98, XP, 7, 8.1, 10, and 11 taskbar, Start menu, window previews, and system tray.',
+      ? 'RetroWin 官方网站：面向 Windows 转 Mac 用户的原生 macOS 任务栏与多窗口生产力工具，内置简洁现代的 Windows 11/10 任务栏（快捷设置、搜索框、单窗口平铺、悬停预览、多屏防遮挡），并支持一键切换 Win7/XP/98/8.1 经典主题。'
+      : 'Official site for RetroWin, a native macOS taskbar and multi-window productivity utility offering clean modern Windows 11 and Windows 10 taskbars (Quick Settings, Search, uncombined per-window buttons, hover previews, multi-monitor support) plus classic Windows 7, XP, 98, and 8.1 themes.',
   };
 }
 
@@ -289,30 +289,31 @@ function buildSoftwareNode(isZh: boolean): Record<string, unknown> {
     releaseNotes: isZh ? `${SITE_URL}/zh/guide/changelog` : `${SITE_URL}/guide/changelog`,
     image: SITE_ICON,
     screenshot: [
-      'https://github.com/a1245582339/picx-images-hosting/raw/master/98bar.lw9claato.webp',
-      'https://github.com/a1245582339/picx-images-hosting/raw/master/xpbar.99tvrocxu7.webp',
-      'https://github.com/a1245582339/picx-images-hosting/raw/master/7bar.2vf9w2v1aj.webp',
       'https://github.com/a1245582339/picx-images-hosting/raw/master/11bar.webp',
+      'https://github.com/a1245582339/picx-images-hosting/raw/master/ScreenShot_2026-02-24_144429_819.5q7ybtkxz9.webp',
+      'https://github.com/a1245582339/picx-images-hosting/raw/master/7bar.2vf9w2v1aj.webp',
+      'https://github.com/a1245582339/picx-images-hosting/raw/master/xpbar.99tvrocxu7.webp',
+      'https://github.com/a1245582339/picx-images-hosting/raw/master/98bar.lw9claato.webp',
     ],
     description: isZh
-      ? '基于 Swift 与 AppKit 开发的原生 macOS 桌面任务栏应用（非虚拟机或 Windows 模拟器）。在 Mac 上还原 Windows 98、XP、7、8.1、10、11 任务栏、开始菜单、跳转列表、单窗口平铺标签、悬浮预览与系统托盘，与原生 Dock 独立共存。'
-      : 'Native Swift and AppKit macOS taskbar utility (not a virtual machine or Windows emulator). Recreates the Windows 98, XP, 7, 8.1, 10, and 11 taskbar, Start menu, Jump Lists, uncombined window buttons, hover previews, and system tray alongside the native macOS Dock.',
+      ? '基于 Swift 与 AppKit 开发的原生 macOS 桌面任务栏与多窗口生产力工具（非虚拟机或 Windows 模拟器）。开箱即提供简洁现代的 Windows 11（居中/靠左 Mica 质感与快捷设置）与 Windows 10（深浅色扁平栏、搜索框与任务视图）主力任务栏，同时内置 Win7、XP、98、8.1 经典主题可自由切换；支持单窗口独立展开、窗口标题、悬停实时预览、右键跳转列表、多显示器防遮挡及微信/Chrome/VS Code 专项兼容，与原生 Dock 无侵入共存。'
+      : 'Native Swift and AppKit macOS taskbar and multi-window productivity utility (not a VM or Windows emulator). Delivers clean, modern Windows 11 (centered/left Mica bar & Quick Settings) and Windows 10 (flat light/dark bar, Search & Task View) daily-driver taskbars alongside optional classic Windows 7, XP, 98, and 8.1 themes — with uncombined per-window buttons, window titles, live hover previews, Jump Lists, multi-monitor support, and active macOS 15–26 Tahoe compatibility.',
     featureList: isZh
       ? [
-          '六代经典主题：Windows 98、Windows XP、Windows 7、Windows 8.1、Windows 10、Windows 11',
-          '独立开始菜单、右键跳转列表（Jump List）、Win10 搜索框/任务视图、Win11 快捷设置面板',
-          '多显示器独立任务栏配置与自动留白防遮挡',
-          '按窗口独立展开按钮、显示窗口标题、点击激活/隐藏、鼠标悬停窗口实时缩略图预览',
-          '应用角标与通知中心横幅橙色闪烁提醒',
-          '与 macOS 原生程序坞（Dock）无侵入共存，不修改系统文件',
+          '现代与经典六代主题自由切换：主力推荐简洁现代的 Windows 11 / Windows 10，同时完整内置 Windows 7、XP、98、8.1',
+          '高效 Windows 式多窗口切换：按应用独立开启多窗口平铺展开（不合并）、显示窗口标题、底层 CGWindowID 稳定排序不乱序、点击显隐与鼠标悬停实时缩略图预览',
+          '完整现代系统交互：Windows 11 快捷设置面板（Wi-Fi/蓝牙/专注/夜览/亮度/音量/实时电量）、Windows 10 搜索框与任务视图（联动调度中心）及随主题换皮的右键 Jump List',
+          '多显示器独立任务栏与自动留白防遮挡，支持贴边自动隐藏与 50%–200% 无级缩放',
+          '面向日常主力的稳定性与兼容性：纯原生 Swift/AppKit、完整适配 macOS 15 Sequoia 与 macOS 26 Tahoe、专项优化微信右键避让与最小化唤醒、固定签名证书跨版本升级保留辅助功能权限',
+          '应用角标与通知中心横幅橙色闪烁提醒，与 macOS 原生程序坞（Dock）无侵入共存，无需关闭 SIP',
         ]
       : [
-          'Six era-accurate themes: Windows 98, Windows XP, Windows 7, Windows 8.1, Windows 10, and Windows 11',
-          'Era-specific Start menus, right-click Jump Lists, Win10 Search box & Task View, and Win11 Quick Settings flyout',
-          'Independent multi-monitor taskbars with automatic window overlap protection',
-          'Uncombined per-window taskbar buttons, window titles, click-to-toggle visibility, and live hover window previews',
-          'Orange taskbar flashing alerts for macOS app badges and Notification Center banners',
-          'Runs cleanly in user space alongside the native macOS Dock without modifying system files',
+          'Modern daily-driver & classic themes: clean Windows 11 (centered/left Mica) and Windows 10 (flat light/dark) plus classic Windows 7, XP, 98, and 8.1',
+          'Per-app multi-window productivity: uncombined per-window buttons, live window titles, CGWindowID-stable drag ordering across tab switches, click-to-toggle, and live hover thumbnail previews',
+          'Full modern desktop controls: Windows 11 Quick Settings flyout (Wi-Fi, Bluetooth, Focus, Night Shift, Brightness, Volume, Battery), Windows 10 Search box & Task View, and right-click Jump Lists',
+          'Independent multi-monitor taskbars with automatic maximized-window overlap guard, edge auto-hide, and 50%–200% scaling',
+          'Production-grade macOS reliability: native Swift/AppKit, actively updated for macOS 15 Sequoia and macOS 26 Tahoe, WeChat/VS Code/Chrome edge-case fixes, and stable certificate signing so Accessibility permissions persist across updates',
+          'Orange notification flashing for app badges and Notification Center banners; runs cleanly in user space alongside the native macOS Dock without disabling SIP',
         ],
     author: { '@id': `${SITE_URL}/#organization` },
     publisher: { '@id': `${SITE_URL}/#organization` },

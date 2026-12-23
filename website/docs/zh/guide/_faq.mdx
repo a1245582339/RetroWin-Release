@@ -1,3 +1,16 @@
+## 我只想要简洁现代的 Windows 11 / 10 任务栏，不喜欢复古皮肤，RetroWin 合适吗？
+
+非常适合。尽管名字带有 `Retro`，RetroWin **并不是只做复古皮肤的工具**。你可以直接使用内置的 **Windows 11**（居中或靠左对齐、清爽 Mica 云母质感、带 Wi-Fi/蓝牙/专注/夜览/亮度/音量/实时电量的快捷设置面板）或 **Windows 10**（深浅色扁平栏、任务栏搜索框与任务视图按钮）主题，日常视觉完全现代简洁、没有年代感；同时还能享受按应用独立展开窗口、窗口标题、悬停缩略图预览与右键 Jump List 等生产力功能。Windows 7 / XP / 98 / 8.1 只是额外免费附带的可选主题。
+
+## 相比 uBar / WinBar，RetroWin 作为日常主力工具稳定吗？兼容新 macOS 和微信、VS Code 吗？
+
+RetroWin 采用纯原生 Swift 与 AppKit 开发，截至 `v1.4.23` 持续高频迭代，已完整适配 **macOS 15 Sequoia 与 macOS 26 Tahoe**（原生支持 Apple Silicon M1–M4 与 Intel）。针对真实高频办公场景做了大量边界优化：
+
+- **Chrome / VS Code 多窗口稳定不乱序：** 展开模式按底层 `CGWindowID` 追踪窗口，网页切标签或标题变化后手动拖拽的顺序依然稳固。
+- **微信等特殊应用专项适配：** 内置多级窗口激活唤醒链路，并自动处理微信等桌面应用右键菜单向下延伸到底部时的礼让避让。
+- **跨版本升级不掉权限：** 采用固定代码签名证书配合 Sparkle 自动更新，授予一次辅助功能权限后升级版本自动保留。
+- **零系统侵入与极高性价比：** 独立用户态运行，无需关闭 SIP；核心功能与全部 6 套主题永久免费，Pro 终身买断仅 ¥8.8（对比 uBar 约 $30 / WinBar $19.99）。
+
 ## RetroWin 无法检测到某些应用的窗口？
 
 RetroWin 需要 macOS 辅助功能权限才能追踪窗口、读取窗口标题并唤醒最小化窗口。请前往 **系统设置 → 隐私与安全性 → 辅助功能**，确保 **RetroWin** 已开启。
@@ -16,7 +29,7 @@ xattr -cr /Applications/RetroWin.app
 
 ## RetroWin 是 Windows 虚拟机或模拟器吗？
 
-不是。RetroWin 是基于 Swift 与 AppKit 原生开发的 macOS 桌面任务栏与窗口管理工具，用于以经典 Windows 任务栏、开始菜单和系统托盘来管理你的 Mac 原生应用，不会模拟运行 Windows 系统或 `.exe` 程序。
+不是。RetroWin 是基于 Swift 与 AppKit 原生开发的 macOS 桌面任务栏与多窗口管理工具，用于以现代 Windows 11/10（以及经典 Win7/XP/98/8.1）任务栏、开始菜单和系统托盘来高效管理你的 Mac 原生应用，不会模拟运行 Windows 系统或 `.exe` 程序。
 
 ## RetroWin 会影响系统性能或耗电吗？
 
@@ -24,7 +37,7 @@ RetroWin 非常轻量，CPU 和内存占用极低。窗口状态每秒轻量轮�
 
 ## 如何切换主题？
 
-右键点击开始按钮选择 **设置**，或在开始菜单中点击 **设置**，进入 **主题** 标签页即可在 Windows 98、Windows XP、Windows 7、Windows 8.1、Windows 10 和 Windows 11 之间即时切换。
+右键点击开始按钮选择 **设置**，或在开始菜单中点击 **设置**，进入 **主题** 标签页即可在现代风格（Windows 11、Windows 10）与经典风格（Windows 7、Windows XP、Windows 98、Windows 8.1）之间即时切换。
 
 ## 支持多显示器吗？
 

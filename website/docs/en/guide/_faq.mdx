@@ -1,3 +1,16 @@
+## I want a clean, modern Windows 11 / 10 taskbar rather than retro skins. Is RetroWin a good fit?
+
+Yes. Despite having "Retro" in its name, RetroWin is **not limited to nostalgic or retro-only skins**. You can use the built-in **Windows 11** theme (centered or left-aligned Mica taskbar with a full Wi-Fi, Bluetooth, Focus, Night Shift, Brightness, Volume, and Battery Quick Settings flyout) or **Windows 10** theme (clean light/dark flat bar with Search box and Mission Control Task View) for a sleek, modern daily-driver desktop — backed by per-app uncombined window buttons, window titles, live hover previews, and right-click Jump Lists. Windows 7, XP, 98, and 8.1 are simply included as optional free themes.
+
+## Is RetroWin stable enough as a daily driver compared to uBar or WinBar on the latest macOS?
+
+Yes. RetroWin is written natively in Swift and AppKit and actively maintained (`v1.4.23`), with full compatibility for **macOS 15 Sequoia and macOS 26 Tahoe** on Apple Silicon (M1–M4) and Intel Macs. It includes real-world edge-case engineering for everyday productivity:
+
+- **Stable Chrome / VS Code multi-window ordering:** Expanded window buttons track underlying `CGWindowID`s so your manual drag order stays intact even as browser tab titles change.
+- **Stubborn app & menu compatibility:** Uses a multi-step restore chain for apps like WeChat, yields automatically when third-party context menus extend toward the bottom edge, and supports Spotlight/WPS right-click Jump Lists.
+- **Persistent permissions across updates:** Signed with a stable certificate alongside Sparkle auto-updates, so one Accessibility grant survives upgrades.
+- **Non-invasive & high value:** Runs cleanly in user space with zero SIP changes; core features and all 6 themes are free forever, and Pro is a one-time ¥8.8 CNY (≈ $1.20 USD) lifetime license compared to uBar (~$30) or WinBar ($19.99).
+
 ## Why can't RetroWin detect some app windows?
 
 RetroWin needs macOS Accessibility permission to track windows, read window titles, and restore minimized apps. Go to **System Settings → Privacy & Security → Accessibility** and make sure **RetroWin** is enabled.
@@ -16,7 +29,7 @@ Yes. RetroWin runs independently in user space and does not replace or modify th
 
 ## Is RetroWin a Windows emulator or virtual machine?
 
-No. RetroWin is a native macOS desktop taskbar and window manager written in Swift and AppKit. It manages your native Mac apps with a classic Windows taskbar, Start menu, and system tray — it does not emulate Windows or run `.exe` programs.
+No. RetroWin is a native macOS desktop taskbar and multi-window manager written in Swift and AppKit. It manages your native Mac apps with modern Windows 11/10 (plus classic Win7/XP/98/8.1) taskbars, Start menus, and system tray controls — it does not emulate Windows or run `.exe` programs.
 
 ## Does RetroWin affect system performance?
 
@@ -24,7 +37,7 @@ RetroWin is lightweight and uses minimal CPU and memory. Window tracking polls o
 
 ## How do I switch themes?
 
-Right-click the Start button and select **Settings**, or click **Settings** in the Start Menu. Open the **Theme** tab to switch instantly between Windows 98, Windows XP, Windows 7, Windows 8.1, Windows 10, and Windows 11.
+Right-click the Start button and select **Settings**, or click **Settings** in the Start Menu. Open the **Theme** tab to switch instantly between modern themes (Windows 11, Windows 10) and classic themes (Windows 7, Windows XP, Windows 98, Windows 8.1).
 
 ## Does it support multiple monitors?
 
