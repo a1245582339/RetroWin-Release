@@ -43,5 +43,20 @@
     "type": "file",
     "name": "contact",
     "label": "Contact"
+  },
+  {
+    "type": "file",
+    "name": "terms",
+    "label": "Terms of Service"
+  },
+  {
+    "type": "file",
+    "name": "privacy",
+    "label": "Privacy Policy"
+  },
+  {
+    "type": "file",
+    "name": "refund",
+    "label": "Refund Policy"
   }
 ]

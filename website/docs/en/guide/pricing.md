@@ -86,3 +86,4 @@ RetroWin offers a **Free tier** and a **Pro lifetime license**. All six modern &
 
 - 📧 Email: **zhipeng.0216@qq.com**
 - 💬 [Contact Support](/guide/contact)
+- 📄 [Terms of Service](/guide/terms) · [Privacy Policy](/guide/privacy) · [Refund Policy](/guide/refund)

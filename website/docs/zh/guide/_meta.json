@@ -43,5 +43,20 @@
     "type": "file",
     "name": "contact",
     "label": "联系我们"
+  },
+  {
+    "type": "file",
+    "name": "terms",
+    "label": "服务条款"
+  },
+  {
+    "type": "file",
+    "name": "privacy",
+    "label": "隐私政策"
+  },
+  {
+    "type": "file",
+    "name": "refund",
+    "label": "退款政策"
   }
 ]

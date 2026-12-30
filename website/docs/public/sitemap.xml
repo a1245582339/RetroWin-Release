@@ -238,4 +238,58 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://retrowin.de5.net/zh/guide/contact" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://retrowin.de5.net/guide/contact" />
   </url>
+  <url>
+    <loc>https://retrowin.de5.net/guide/terms</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://retrowin.de5.net/guide/terms" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://retrowin.de5.net/zh/guide/terms" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://retrowin.de5.net/guide/terms" />
+  </url>
+  <url>
+    <loc>https://retrowin.de5.net/zh/guide/terms</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://retrowin.de5.net/guide/terms" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://retrowin.de5.net/zh/guide/terms" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://retrowin.de5.net/guide/terms" />
+  </url>
+  <url>
+    <loc>https://retrowin.de5.net/guide/privacy</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://retrowin.de5.net/guide/privacy" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://retrowin.de5.net/zh/guide/privacy" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://retrowin.de5.net/guide/privacy" />
+  </url>
+  <url>
+    <loc>https://retrowin.de5.net/zh/guide/privacy</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://retrowin.de5.net/guide/privacy" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://retrowin.de5.net/zh/guide/privacy" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://retrowin.de5.net/guide/privacy" />
+  </url>
+  <url>
+    <loc>https://retrowin.de5.net/guide/refund</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://retrowin.de5.net/guide/refund" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://retrowin.de5.net/zh/guide/refund" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://retrowin.de5.net/guide/refund" />
+  </url>
+  <url>
+    <loc>https://retrowin.de5.net/zh/guide/refund</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://retrowin.de5.net/guide/refund" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://retrowin.de5.net/zh/guide/refund" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://retrowin.de5.net/guide/refund" />
+  </url>
 </urlset>

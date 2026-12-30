@@ -85,3 +85,4 @@ RetroWin 提供**永久免费版**和 **Pro 买断版**。全部 6 套现代与�
 
 - 📧 邮箱：**zhipeng.0216@qq.com**
 - 💬 [联系我们（微信 / GitHub Issues）](/zh/guide/contact)
+- 📄 [服务条款](/zh/guide/terms) · [隐私政策](/zh/guide/privacy) · [退款政策](/zh/guide/refund)

@@ -152,7 +152,7 @@ ${sectionContent}
       message:
         'RetroWin for macOS (v' +
         VERSION_META.version +
-        ') · <a href="/guide/installation">Install</a> · <a href="/guide/comparison">Compare vs Dock, uBar &amp; WinBar</a> · <a href="/guide/pricing">Pricing</a> · <a href="/guide/changelog">Changelog</a> · <a href="/guide/faq">FAQ</a> · <a href="https://github.com/a1245582339/RetroWin-Release" target="_blank" rel="noopener noreferrer">GitHub Releases</a>',
+        ') · <a href="/guide/installation">Install</a> · <a href="/guide/comparison">Compare vs Dock, uBar &amp; WinBar</a> · <a href="/guide/pricing">Pricing</a> · <a href="/guide/changelog">Changelog</a> · <a href="/guide/faq">FAQ</a> · <a href="/guide/terms">Terms</a> · <a href="/guide/privacy">Privacy</a> · <a href="/guide/refund">Refund Policy</a> · <a href="https://github.com/a1245582339/RetroWin-Release" target="_blank" rel="noopener noreferrer">GitHub Releases</a>',
     },
     llmsUI: {
       injectLlmsHint: false,

@@ -63,6 +63,12 @@ const EN_PAGE_KEYWORDS: Record<string, string> = {
     'RetroWin FAQ, modern Windows 11 taskbar macOS, RetroWin vs uBar WinBar stability, Mac app damaged Gatekeeper xattr, macOS Accessibility permission, taskbar auto-hide Mac, multiple monitors taskbar macOS, transfer RetroWin license',
   '/guide/contact':
     'RetroWin support, RetroWin contact email, license key activation help, GitHub Issues RetroWin',
+  '/guide/terms':
+    'RetroWin Terms of Service, RetroWin Pro license terms, macOS software EULA, device transfer',
+  '/guide/privacy':
+    'RetroWin Privacy Policy, macOS Accessibility privacy, zero telemetry Mac taskbar, offline RSA license',
+  '/guide/refund':
+    'RetroWin Refund Policy, RetroWin Pro 14-day refund, license refund macOS software',
 };
 
 const ZH_PAGE_KEYWORDS: Record<string, string> = {
@@ -85,6 +91,12 @@ const ZH_PAGE_KEYWORDS: Record<string, string> = {
     'RetroWin 常见问题, Mac 现代 Win11 任务栏, RetroWin 对比 uBar WinBar 稳定性, Mac 提示应用已损坏 xattr, 辅助功能权限开启, 任务栏自动隐藏, 多显示器独立任务栏, 许可证换机解绑',
   '/zh/guide/contact':
     'RetroWin 联系我们, RetroWin 客服微信, 许可证密钥激活支持, GitHub Issues 反馈',
+  '/zh/guide/terms':
+    'RetroWin 服务条款, RetroWin Pro 授权协议, 一次性买断许可证条款',
+  '/zh/guide/privacy':
+    'RetroWin 隐私政策, macOS 辅助功能隐私, 本地运行零遥测, 离线许可证验签',
+  '/zh/guide/refund':
+    'RetroWin 退款政策, RetroWin Pro 14天退款, 软件许可证退款说明',
 };
 
 export function keywordsForRoute(routePath: string): string {
@@ -215,6 +227,9 @@ const BREADCRUMB_LABELS_EN: Record<string, string> = {
   '/guide/changelog': 'Changelog',
   '/guide/faq': 'FAQ',
   '/guide/contact': 'Contact',
+  '/guide/terms': 'Terms of Service',
+  '/guide/privacy': 'Privacy Policy',
+  '/guide/refund': 'Refund Policy',
 };
 
 const BREADCRUMB_LABELS_ZH: Record<string, string> = {
@@ -227,6 +242,9 @@ const BREADCRUMB_LABELS_ZH: Record<string, string> = {
   '/zh/guide/changelog': '更新日志',
   '/zh/guide/faq': '常见问题',
   '/zh/guide/contact': '联系我们',
+  '/zh/guide/terms': '服务条款',
+  '/zh/guide/privacy': '隐私政策',
+  '/zh/guide/refund': '退款政策',
 };
 
 const PRODUCT_INTENT_EN_PATHS = new Set([

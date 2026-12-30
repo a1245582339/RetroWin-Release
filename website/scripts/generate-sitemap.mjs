@@ -132,6 +132,30 @@ const ROUTE_PAIRS = [
     changefreq: 'monthly',
     priority: '0.5',
   },
+  {
+    enPath: '/guide/terms',
+    zhPath: '/zh/guide/terms',
+    enSource: 'website/docs/en/guide/terms.md',
+    zhSource: 'website/docs/zh/guide/terms.md',
+    changefreq: 'yearly',
+    priority: '0.3',
+  },
+  {
+    enPath: '/guide/privacy',
+    zhPath: '/zh/guide/privacy',
+    enSource: 'website/docs/en/guide/privacy.md',
+    zhSource: 'website/docs/zh/guide/privacy.md',
+    changefreq: 'yearly',
+    priority: '0.3',
+  },
+  {
+    enPath: '/guide/refund',
+    zhPath: '/zh/guide/refund',
+    enSource: 'website/docs/en/guide/refund.md',
+    zhSource: 'website/docs/zh/guide/refund.md',
+    changefreq: 'yearly',
+    priority: '0.3',
+  },
 ];
 
 function escapeXml(str) {
