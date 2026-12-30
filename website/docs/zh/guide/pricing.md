@@ -69,7 +69,7 @@ RetroWin 提供**永久免费版**和 **Pro 买断版**。全部 6 套现代与�
 <div style="display: flex; justify-content: center; margin: 24px 0;">
   <div style="text-align: center; border: 1px solid #e0e0e0; border-radius: 8px; padding: 24px 32px; min-width: 240px;">
     <p style="margin: 0 0 12px 0; font-size: 18px; font-weight: 600; color: #0070ba;">PayPal</p>
-    <p style="margin: 0 0 8px 0; color: #666; font-size: 13px;">转账 $1.20 USD（或等值 ¥8.8）至</p>
+    <p style="margin: 0 0 8px 0; color: #666; font-size: 13px;">转账 $2 USD 至</p>
     <p style="margin: 0; font-size: 15px; word-break: break-all;"><strong>1245582339@qq.com</strong></p>
   </div>
 </div>

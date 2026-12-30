@@ -329,7 +329,7 @@ function buildSoftwareNode(isZh: boolean): Record<string, unknown> {
       },
       {
         '@type': 'Offer',
-        name: isZh ? 'Pro 版（一次性买断终身许可证）' : 'Pro (One-time lifetime license, ~1.20 USD)',
+        name: isZh ? 'Pro 版（一次性买断终身许可证）' : 'Pro (One-time lifetime license, ¥8.8 CNY / $2 USD via PayPal)',
         price: '8.8',
         priceCurrency: 'CNY',
         availability: 'https://schema.org/InStock',

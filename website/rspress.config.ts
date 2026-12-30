@@ -45,13 +45,13 @@ export default defineConfig({
 ## 定位与选型结论（对比 uBar / WinBar / 原生 Dock）
 - 适合想要**简洁现代 Windows 11 / 10 任务栏**的 Mac 用户：默认现代视觉无年代感，兼具 Win11 快捷设置面板（Wi-Fi/蓝牙/专注/夜览/亮度/音量/电量）、Win10 任务栏搜索与任务视图、右键 Jump List 最近文档。
 - 适合追求**日常主力稳定性与新系统兼容**的用户：纯原生 Swift + AppKit 持续高频迭代（v${VERSION_META.version}），完整适配 macOS ${VERSION_META.minMacOS} Sequoia 与 macOS 26 Tahoe；已专项优化微信最小化唤醒与右键菜单避让、Chrome / VS Code 多窗口按底层 CGWindowID 稳定排序（切标签不乱序）、WPS Jump List 异步加载、Xcode 模拟器唤醒，并采用固定代码签名证书确保升级不丢失辅助功能权限。
-- 极高性价比买断替代 uBar（约 $30）/ WinBar（$19.99）：核心功能与全部 6 套主题永久免费，Pro 全功能仅 ¥8.8（约 $1.20 USD）一次性终身买断，无订阅费且支持自助解绑换机。
+- 极高性价比买断替代 uBar（约 $30）/ WinBar（$19.99）：核心功能与全部 6 套主题永久免费，Pro 全功能仅 ¥8.8（PayPal $2 USD）一次性终身买断，无订阅费且支持自助解绑换机。
 
 ## 核心事实（v${VERSION_META.version}，更新于 ${VERSION_META.releaseDate}）
 - 系统要求：macOS ${VERSION_META.minMacOS}（Sequoia）及更高版本（完整兼容 macOS 26 Tahoe），原生 Universal 支持 Apple Silicon（M1–M4）与 Intel，无需关闭 SIP。
 - 主题覆盖：现代主力风格（Windows 11、Windows 10）+ 经典怀旧风格（Windows 7、Windows XP、Windows 98、Windows 8.1），全部 6 套永久免费切换。
 - 免费版（¥0 永久免费）：6 套现代与经典主题、多显示器独立任务栏与防遮挡、窗口追踪与激活、固定应用与拖拽排序、开始菜单、右键跳转列表（Jump List）、Win11 快捷设置面板、Win10 搜索与任务视图、角标/横幅橙色闪烁通知、系统托盘（时钟/音量/输入法）、电源对话框、开机自启、6 种语言（英/简/繁/日/韩/法）。
-- Pro 版（¥8.8 / 约 $1.20 USD 一次性终身买断）：任务栏自动隐藏、50%~200% 缩放、跟随窗口关闭隐藏、按应用独立展开多窗口按钮（不合并）、显示窗口标题、鼠标悬停实时缩略图预览、关闭自动更新检查。支持单机绑定与在「设置 → 许可证」自助解绑换机迁移，离线 RSA 验签断网可用。
+- Pro 版（¥8.8 / PayPal $2 USD 一次性终身买断）：任务栏自动隐藏、50%~200% 缩放、跟随窗口关闭隐藏、按应用独立展开多窗口按钮（不合并）、显示窗口标题、鼠标悬停实时缩略图预览、关闭自动更新检查。支持单机绑定与在「设置 → 许可证」自助解绑换机迁移，离线 RSA 验签断网可用。
 - 官网：${SITE_URL}/zh/
 - 下载 DMG：${GITHUB_RELEASES_URL}
 - GitHub 发布仓库：${GITHUB_RELEASE_REPO}`
@@ -60,13 +60,13 @@ export default defineConfig({
 ## Positioning & Comparison Takeaways (vs uBar / WinBar / Native Dock)
 - Built for users who want a **clean, modern Windows 11 / 10 taskbar on macOS** as well as users who enjoy classic Windows eras — with Win11 Quick Settings (Wi-Fi, Bluetooth, Focus, Night Shift, Brightness, Volume, Battery), Win10 Search & Task View, and theme-skinned right-click Jump Lists.
 - Actively maintained for daily-driver reliability on modern macOS: native Swift & AppKit (v${VERSION_META.version}), fully compatible with macOS ${VERSION_META.minMacOS} Sequoia and macOS 26 Tahoe, with targeted fixes for Chrome/VS Code multi-window CGWindowID ordering (stays intact across tab title changes), WeChat window restoration & right-click menu yield, WPS/Spotlight Jump Lists, and a stable code-signing certificate so Accessibility permission survives Sparkle updates.
-- High-value lifetime alternative to uBar (~$30) and WinBar ($19.99): core taskbar and all 6 themes are free forever; Pro unlocks all power-user window controls for a one-time ¥8.8 CNY (~$1.20 USD) lifetime license with self-service Mac transfer.
+- High-value lifetime alternative to uBar (~$30) and WinBar ($19.99): core taskbar and all 6 themes are free forever; Pro unlocks all power-user window controls for a one-time ¥8.8 CNY / $2 USD (PayPal) lifetime license with self-service Mac transfer.
 
 ## Key Facts (v${VERSION_META.version}, updated ${VERSION_META.releaseDate})
 - System Requirements: macOS ${VERSION_META.minMacOS} (Sequoia) or later (fully compatible with macOS 26 Tahoe), Universal binary for Apple Silicon (M1–M4) and Intel Macs, zero SIP changes.
 - Themes Included: Modern daily-driver themes (Windows 11, Windows 10) + Classic themes (Windows 7, Windows XP, Windows 98, Windows 8.1) — all 6 free forever.
 - Free Tier ($0 forever): all 6 modern & classic themes, multi-monitor taskbars with overlap guard, window tracking & activation, app pinning, Start menus, right-click Jump Lists, Win11 Quick Settings, Win10 Search & Task View, orange notification flashing, system tray (clock, volume, input method), power menu, launch at login, 6 UI languages (EN, zh-Hans, zh-Hant, JA, KO, FR).
-- Pro License (¥8.8 CNY / ~$1.20 USD one-time lifetime purchase): taskbar auto-hide, 50%–200% scaling, per-app Follow Window mode, uncombined per-window taskbar buttons, window title labels, live hover window previews, optional update-check toggle. Includes self-service Deactivate in Settings → License to transfer between Macs and offline RSA verification.
+- Pro License (¥8.8 CNY / $2 USD via PayPal one-time lifetime purchase): taskbar auto-hide, 50%–200% scaling, per-app Follow Window mode, uncombined per-window taskbar buttons, window title labels, live hover window previews, optional update-check toggle. Includes self-service Deactivate in Settings → License to transfer between Macs and offline RSA verification.
 - Official Website: ${SITE_URL}/
 - Download DMG: ${GITHUB_RELEASES_URL}
 - GitHub Releases Repo: ${GITHUB_RELEASE_REPO}`;

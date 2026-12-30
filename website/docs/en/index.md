@@ -77,7 +77,7 @@ features:
 | **Included Themes** | **Modern daily-driver:** Windows 11, Windows 10 ｜ **Classic:** Windows 7, Windows XP, Windows 98, Windows 8.1 |
 | **Reliability & App Fixes** | Native Swift/AppKit; `CGWindowID`-stable Chrome/VS Code drag ordering, WeChat restore & menu yield, stable signing across Sparkle updates |
 | **System Safety** | User-space app via macOS Accessibility API; works alongside native Dock; zero SIP modification |
-| **Pricing** | **Free forever** core taskbar & all 6 themes; **Pro ¥8.8 CNY (≈ \$1.20 USD)** one-time lifetime license (vs uBar ~\$30 / WinBar \$19.99) |
+| **Pricing** | **Free forever** core taskbar & all 6 themes; **Pro ¥8.8 CNY / \$2 USD (PayPal)** one-time lifetime license (vs uBar ~\$30 / WinBar \$19.99) |
 | **Download** | Direct `.dmg` installer from [GitHub Releases](https://github.com/a1245582339/RetroWin-Release/releases) |
 
 ## Built for Everyday Multi-Window Productivity on macOS
@@ -87,7 +87,7 @@ The default macOS Dock groups windows by application icon, hides multi-window ti
 - **Modern Windows 11 & 10 out of the box:** Prefer a clean, contemporary look? Pick **Windows 11** (centered or left-aligned bar, subtle Mica buttons, right-click `Win + X` power menu, and a full Quick Settings flyout for Wi-Fi, Bluetooth, Focus, Night Shift, Brightness, Volume, and live Battery percentage) or **Windows 10** (light/dark acrylic bar with Search box and Mission Control Task View button).
 - **Granular per-application window controls:** Configure **Expand Windows (uncombined)**, **Show Window Title**, and **Follow Window** per app — keep Chrome, VS Code, and Terminal expanded with readable titles while keeping chat or music apps compact. Expanded buttons track underlying `CGWindowID`s so manual drag order stays stable even when browser tab titles change.
 - **Battle-tested macOS edge-case handling:** Engineered for daily use on current macOS releases (Sequoia & Tahoe), with multi-step restoration for stubborn minimized apps (like WeChat), automatic bottom-edge right-click menu yield, Spotlight/WPS right-click **Jump Lists**, and a stable code-signing certificate so Accessibility permission persists across updates.
-- **Accessible lifetime pricing:** All 6 modern & classic themes, Start menus, Jump Lists, Win11 Quick Settings, multi-monitor support, pinning, and notification alerts are **free forever**. Pro unlocks auto-hide, scaling, uncombined per-window buttons, window titles, and live hover previews for a one-time **¥8.8 CNY (≈ \$1.20 USD)** lifetime license.
+- **Accessible lifetime pricing:** All 6 modern & classic themes, Start menus, Jump Lists, Win11 Quick Settings, multi-monitor support, pinning, and notification alerts are **free forever**. Pro unlocks auto-hide, scaling, uncombined per-window buttons, window titles, and live hover previews for a one-time **¥8.8 CNY / \$2 USD (PayPal)** lifetime license.
 
 ## Explore the Documentation
 

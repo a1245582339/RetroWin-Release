@@ -1,11 +1,11 @@
 ---
 title: "Pricing – Free vs Pro Lifetime License"
-description: Compare RetroWin Free and Pro for macOS. Modern Windows 11/10 and classic Win7/XP/98/8.1 themes are free forever; unlock auto-hide, scaling, per-window buttons, and hover previews for a one-time ¥8.8 (~$1.20 USD) lifetime license — a fraction of uBar or WinBar.
+description: Compare RetroWin Free and Pro for macOS. Modern Windows 11/10 and classic Win7/XP/98/8.1 themes are free forever; unlock auto-hide, scaling, per-window buttons, and hover previews for a one-time ¥8.8 CNY / $2 USD (PayPal) lifetime license — a fraction of uBar or WinBar.
 ---
 
 # Pricing & Pro License
 
-RetroWin offers a **Free tier** and a **Pro lifetime license**. All six modern & classic Windows themes (Win11, 10, 7, XP, 98, 8.1), Start menus, Jump Lists, Win11 Quick Settings, multi-monitor support, app pinning, notification flashing, and the system tray are **free forever**. Upgrading to **Pro** is a **one-time payment of ¥8.8 CNY (≈ \$1.20 USD)** with lifetime updates — no subscriptions, and a fraction of uBar (~\$30) or WinBar (\$19.99).
+RetroWin offers a **Free tier** and a **Pro lifetime license**. All six modern & classic Windows themes (Win11, 10, 7, XP, 98, 8.1), Start menus, Jump Lists, Win11 Quick Settings, multi-monitor support, app pinning, notification flashing, and the system tray are **free forever**. Upgrading to **Pro** is a **one-time payment of ¥8.8 CNY (WeChat Pay / Alipay) or \$2 USD (PayPal)** with lifetime updates — no subscriptions, and a fraction of uBar (~\$30) or WinBar (\$19.99).
 
 <div style="display: flex; gap: 24px; justify-content: center; flex-wrap: wrap; margin: 40px 0;">
   <div style="border: 1px solid #e0e0e0; border-radius: 12px; padding: 32px 28px; width: 280px; text-align: center; background: var(--rp-c-bg); position: relative;">
@@ -20,7 +20,7 @@ RetroWin offers a **Free tier** and a **Pro lifetime license**. All six modern &
     <h3 style="margin: 0 0 8px 0; font-size: 20px;">Pro</h3>
     <p style="color: #666; font-size: 14px; margin: 0 0 16px 0;">Unlock all advanced window &amp; layout features</p>
     <div style="font-size: 36px; font-weight: bold; margin: 16px 0; color: #0078d4;">¥8.8</div>
-    <p style="color: #999; font-size: 13px; margin: -12px 0 0 0;">≈ $1.20 USD</p>
+    <p style="color: #999; font-size: 13px; margin: -12px 0 0 0;">$2 USD via PayPal</p>
     <p style="color: #999; font-size: 13px; margin: 0 0 24px 0;">One-time purchase, lifetime access</p>
     <a href="#payment-methods" style="display: inline-block; padding: 10px 32px; background: #0078d4; color: white; border-radius: 8px; text-decoration: none; font-weight: 500;">Buy Now</a>
   </div>
@@ -70,7 +70,7 @@ RetroWin offers a **Free tier** and a **Pro lifetime license**. All six modern &
 <div style="display: flex; justify-content: center; margin: 24px 0;">
   <div style="text-align: center; border: 1px solid #e0e0e0; border-radius: 8px; padding: 24px 32px; min-width: 240px;">
     <p style="margin: 0 0 12px 0; font-size: 18px; font-weight: 600; color: #0070ba;">PayPal</p>
-    <p style="margin: 0 0 8px 0; color: #666; font-size: 13px;">Send $1.20 USD (or ¥8.8 CNY equivalent) to</p>
+    <p style="margin: 0 0 8px 0; color: #666; font-size: 13px;">Send $2 USD to</p>
     <p style="margin: 0; font-size: 15px; word-break: break-all;"><strong>1245582339@qq.com</strong></p>
   </div>
 </div>

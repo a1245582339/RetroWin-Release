@@ -103,7 +103,7 @@ A: Yes. RetroWin is written natively in Swift and AppKit and actively maintained
 - **Stable Chrome / VS Code multi-window ordering:** Expanded window buttons track underlying `CGWindowID`s so your manual drag order stays intact even as browser tab titles change.
 - **Stubborn app & menu compatibility:** Uses a multi-step restore chain for apps like WeChat, yields automatically when third-party context menus extend toward the bottom edge, and supports Spotlight/WPS right-click Jump Lists.
 - **Persistent permissions across updates:** Signed with a stable certificate alongside Sparkle auto-updates, so one Accessibility grant survives upgrades.
-- **Non-invasive & high value:** Runs cleanly in user space with zero SIP changes; core features and all 6 themes are free forever, and Pro is a one-time ¥8.8 CNY (≈ $1.20 USD) lifetime license compared to uBar (~$30) or WinBar ($19.99).
+- **Non-invasive & high value:** Runs cleanly in user space with zero SIP changes; core features and all 6 themes are free forever, and Pro is a one-time ¥8.8 CNY / $2 USD (PayPal) lifetime license compared to uBar (~$30) or WinBar ($19.99).
 
 **Q: Why can't RetroWin detect some app windows?**
 

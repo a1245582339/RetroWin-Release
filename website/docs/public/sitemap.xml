@@ -4,7 +4,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://retrowin.de5.net/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://retrowin.de5.net/" />
@@ -30,7 +30,7 @@
   </url>
   <url>
     <loc>https://retrowin.de5.net/guide/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://retrowin.de5.net/guide/" />
@@ -48,7 +48,7 @@
   </url>
   <url>
     <loc>https://retrowin.de5.net/guide/comparison</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://retrowin.de5.net/guide/comparison" />
@@ -150,7 +150,7 @@
   </url>
   <url>
     <loc>https://retrowin.de5.net/guide/pricing</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://retrowin.de5.net/guide/pricing" />
@@ -159,7 +159,7 @@
   </url>
   <url>
     <loc>https://retrowin.de5.net/zh/guide/pricing</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://retrowin.de5.net/guide/pricing" />
@@ -186,7 +186,7 @@
   </url>
   <url>
     <loc>https://retrowin.de5.net/guide/faq</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://retrowin.de5.net/guide/faq" />

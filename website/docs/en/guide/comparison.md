@@ -25,14 +25,14 @@ Below is a factual comparison of **RetroWin** against **uBar**, **WinBar**, the 
 | **Multi-Monitor Independent Bars** | ✅ (Per-display toggle + window overlap guard) | ✅ | ✅ | Moves between active screens | ✅ | Primary display focus | ✅ |
 | **Latest macOS Support (Sequoia / Tahoe)** | **✅ Actively updated** (Native Swift/AppKit, v1.4.23) | Slower update cadence | ✅ (macOS 14+) | Built-in | ✅ | Community-maintained | Community-maintained |
 | **Modifies System Files or Disables SIP** | **No** (Standalone user-space app) | No | No | Built-in | No | No | No |
-| **Pricing Model** | **Free** core & all 6 themes · **¥8.8 (~\$1.20)** lifetime Pro | Paid (~\$30 license) | Paid (\$19.99 one-time) | Built-in | Paid / trial | Free / open-source | Free / open-source |
+| **Pricing Model** | **Free** core & all 6 themes · **¥8.8 / \$2 (PayPal)** lifetime Pro | Paid (~\$30 license) | Paid (\$19.99 one-time) | Built-in | Paid / trial | Free / open-source | Free / open-source |
 
 ## Which macOS Taskbar Tool Fits Your Workflow?
 
 ### Choose RetroWin if you want:
 - **A clean, modern Windows 11 or Windows 10 daily-driver taskbar (not retro-only):** Despite "Retro" in the name, RetroWin's **Windows 11** (centered or left-aligned Mica bar + Quick Settings flyout) and **Windows 10** (light/dark flat bar + Search box + Mission Control Task View) themes give you a clean contemporary taskbar for everyday work — with faithful **Windows 7, XP, 98, and 8.1** themes included as a bonus whenever you want to switch.
 - **Per-application window control built for real-world macOS stability:** Enable **Expand Windows (uncombined)**, **Show Window Title**, and **Follow Window** per app (for example, expanding Chrome, VS Code, and Terminal while keeping Slack or Music compact). Expanded buttons track underlying `CGWindowID`s so manual drag order survives browser tab changes; active releases target **macOS 15 Sequoia and macOS 26 Tahoe** with stubborn-app restore handling, bottom-edge right-click menu yield, right-click **Jump Lists**, and stable certificate signing so Accessibility permission persists across updates.
-- **Best-in-class lifetime value:** Core features and all 6 modern & classic themes are **free forever**. Pro unlocks auto-hide, scaling, per-window expansion, window titles, and live hover previews for a one-time **¥8.8 CNY (≈ \$1.20 USD)** lifetime license — a fraction of uBar (~\$30) or WinBar (\$19.99) — with self-service Mac-to-Mac license transfer.
+- **Best-in-class lifetime value:** Core features and all 6 modern & classic themes are **free forever**. Pro unlocks auto-hide, scaling, per-window expansion, window titles, and live hover previews for a one-time **¥8.8 CNY / \$2 USD (PayPal)** lifetime license — a fraction of uBar (~\$30) or WinBar (\$19.99) — with self-service Mac-to-Mac license transfer.
 
 ### When another option makes sense:
 - **uBar, WinBar, or Taskbar (lawand.io):** Worth evaluating if you prefer a neutral macOS-accented utility bar without right-click Jump Lists or Windows 11 Quick Settings and do not mind higher paid license pricing.
