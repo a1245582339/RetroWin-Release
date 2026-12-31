@@ -23,7 +23,7 @@ Below is a factual comparison of **RetroWin** against **uBar**, **WinBar**, the 
 | **Win11 Quick Settings & Win10 Search/Task View** | ✅ (Wi-Fi, Bluetooth, Focus, Night Shift, Brightness, Battery) | ❌ | Basic system tray | ❌ (Separate Control Center) | ❌ | ❌ | ❌ |
 | **Notification Alerts** | ✅ (Win11 pulse / orange flash for badges + banners) | Badge count / alerts | Badge indicator | Bouncing icon / red badge | Badge indicator | ❌ | ❌ |
 | **Multi-Monitor Independent Bars** | ✅ (Per-display toggle + window overlap guard) | ✅ | ✅ | Moves between active screens | ✅ | Primary display focus | ✅ |
-| **Latest macOS Support (Sequoia / Tahoe)** | **✅ Actively updated** (Native Swift/AppKit, v1.4.23) | Slower update cadence | ✅ (macOS 14+) | Built-in | ✅ | Community-maintained | Community-maintained |
+| **Latest macOS Support (Sequoia / Tahoe)** | **✅ Actively updated** (Native Swift/AppKit, v1.4.24) | Slower update cadence | ✅ (macOS 14+) | Built-in | ✅ | Community-maintained | Community-maintained |
 | **Modifies System Files or Disables SIP** | **No** (Standalone user-space app) | No | No | Built-in | No | No | No |
 | **Pricing Model** | **Free** core & all 6 themes · **¥8.8 / \$2 (PayPal)** lifetime Pro | Paid (~\$30 license) | Paid (\$19.99 one-time) | Built-in | Paid / trial | Free / open-source | Free / open-source |
 

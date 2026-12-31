@@ -11,7 +11,7 @@ Everything you need to install **RetroWin**, configure multi-monitor window mana
 - **[Screenshots & Theme Details](/guide/screenshots)** — Modern Windows 11/10 taskbars, Quick Settings, classic themes, Start menus, and settings panels
 - **[Installation & Uninstall Guide](/guide/installation)** — Download the DMG, approve Gatekeeper, enable Accessibility permission, or uninstall cleanly
 - **[Pricing & License Transfer](/guide/pricing)** — Free vs Pro (¥8.8 CNY / \$2 USD via PayPal one-time), offline RSA activation, and switching Macs
-- **[Changelog & Release Notes](/guide/changelog)** — What's new in `v1.4.23` and recent updates
+- **[Changelog & Release Notes](/guide/changelog)** — What's new in `v1.4.24` and recent updates
 - **[Frequently Asked Questions](/guide/faq)** — Gatekeeper, auto-hide in fullscreen, multi-monitor settings, and upgrade permissions
 - **[Classic Windows Wallpapers](/guide/wallpapers)** — Original Windows 98 Clouds, XP Bliss, Win7 Aero, Win8.1, Win10, and Win11 Bloom wallpapers
 - **[Contact & Support](/guide/contact)** — Email, GitHub Issues, and WeChat support

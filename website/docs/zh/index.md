@@ -4,7 +4,7 @@ titleSuffix: macOS 原生 Windows 11/10 任务栏与多窗口管理工具
 description: RetroWin 是一款面向 Windows 转 Mac 用户的原生 macOS 任务栏与多窗口生产力工具，提供简洁现代的 Windows 11 / 10 主力任务栏（单窗口平铺、悬停预览、快捷设置、多屏防遮挡），并内置 Windows 7 / XP / 98 / 8.1 经典主题，与原生 Dock 无侵入共存。
 hero:
   badge:
-    text: v1.4.23 · 原生适配 macOS 15 Sequoia – macOS 26 Tahoe
+    text: v1.4.24 · 原生适配 macOS 15 Sequoia – macOS 26 Tahoe
     link: /zh/guide/changelog
   name: RetroWin
   text: macOS 上的现代 Windows 任务栏与窗口管理
@@ -71,7 +71,7 @@ features:
 
 | 项目 | 详细说明 |
 | :--- | :--- |
-| **当前最新版本** | `v1.4.23`（2026 年 12 月持续活跃更新 — [查看更新日志](/zh/guide/changelog)） |
+| **当前最新版本** | `v1.4.24`（2026 年 12 月持续活跃更新 — [查看更新日志](/zh/guide/changelog)） |
 | **支持系统版本** | **macOS 15.0 (Sequoia) 及更高版本**（原生完整兼容 **macOS 26 Tahoe**） |
 | **处理器架构** | 原生 Universal 通用二进制，支持 **Apple Silicon（M1 / M2 / M3 / M4）** 与 **Intel** Mac |
 | **内置风格主题** | **现代主力：** Windows 11、Windows 10 ｜ **经典风格：** Windows 7、Windows XP、Windows 98、Windows 8.1 |
@@ -95,5 +95,5 @@ macOS 默认程序坞（Dock）以“应用图标”为单位折叠所有窗口�
 - **[实机截图展示（从现代 Win11/10 到经典 Win7/XP/98）](/zh/guide/screenshots)** — 直观预览现代 Windows 11/10 任务栏、快捷设置面板、经典主题及设置界面。
 - **[下载安装、权限配置与干净卸载](/zh/guide/installation)** — 两分钟完成 DMG 安装、Gatekeeper 放行与辅助功能授权。
 - **[免费版 vs Pro 版价格与换机解绑](/zh/guide/pricing)** — 查看完整功能对比表、微信/支付宝/PayPal 购买流程及换电脑自助迁移说明。
-- **[版本更新日志（Changelog）](/zh/guide/changelog)** — 查看 `v1.4.23` 及历次版本的功能迭代与边界问题修复。
+- **[版本更新日志（Changelog）](/zh/guide/changelog)** — 查看 `v1.4.24` 及历次版本的功能迭代与边界问题修复。
 - **[常见问题排查（FAQ）](/zh/guide/faq)** — 解答现代风格适配、稳定性对比、首次打开拦截、全屏自动隐藏与多显示器配置。

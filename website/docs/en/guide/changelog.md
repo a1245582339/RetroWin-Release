@@ -7,7 +7,12 @@ description: Official RetroWin release history and changelog for macOS — track
 
 RetroWin ships regular updates via built-in **Sparkle** automatic update checks and direct `.dmg` / `.zip` downloads on [GitHub Releases](https://github.com/a1245582339/RetroWin-Release/releases). Releases are signed with a stable self-signed certificate so your macOS Accessibility permission carries across upgrades.
 
-## v1.4.23 — December 16, 2026 (Latest)
+## v1.4.24 — December 31, 2026 (Latest)
+
+- **Accurate window hover previews:** Filter out auxiliary child overlays, scrims, and non-standard layer-0 panels (such as Gemini top overlays, Android Emulator side toolbars, and Chrome GPU helpers) using Accessibility window metadata with a non-AX containment fallback, preventing single-window apps from showing duplicate blurry preview cards.
+- **More reliable window matching & titles:** Fill empty preview titles from Accessibility `AXTitle`, exclude transparent `alpha=0` windows from visible counts, and match expanded-mode previews as well as preview click/close actions by `CGWindowID` first.
+
+## v1.4.23 — December 16, 2026
 
 - **Hover highlight cleanup on scroll:** Fixed stale multi-row hover highlights when scrolling Start menu and search result lists while the mouse cursor remains stationary across all six themes.
 - **Finder in Start menu & search:** Included macOS **Finder** in the scanned All Apps catalog and Start menu search results so you can pin or launch Finder directly like Windows Explorer.

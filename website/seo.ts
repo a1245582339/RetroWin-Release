@@ -15,14 +15,14 @@ function loadVersionMeta(): VersionMeta {
     const raw = fs.readFileSync(path.join(__dirname, 'version.json'), 'utf8');
     const parsed = JSON.parse(raw) as Partial<VersionMeta>;
     return {
-      version: parsed.version || '1.4.23',
-      releaseDate: parsed.releaseDate || '2026-12-16',
+      version: parsed.version || '1.4.24',
+      releaseDate: parsed.releaseDate || '2026-12-31',
       minMacOS: parsed.minMacOS || '15.0',
     };
   } catch {
     return {
-      version: '1.4.23',
-      releaseDate: '2026-12-16',
+      version: '1.4.24',
+      releaseDate: '2026-12-31',
       minMacOS: '15.0',
     };
   }

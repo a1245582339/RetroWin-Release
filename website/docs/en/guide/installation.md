@@ -15,7 +15,7 @@ Get RetroWin running on your Mac in under two minutes. RetroWin is a native Univ
 ## Step 1: Download & Install the DMG
 
 1. Visit the official [RetroWin GitHub Releases page](https://github.com/a1245582339/RetroWin-Release/releases).
-2. Download the latest `RetroWin-<version>.dmg` file (currently `v1.4.23`).
+2. Download the latest `RetroWin-<version>.dmg` file (currently `v1.4.24`).
 3. Open the `.dmg` disk image and drag **RetroWin** into your **Applications** folder.
 4. Launch **RetroWin** from Applications. Because RetroWin is signed with a standalone self-signed certificate rather than distributed via the Mac App Store, macOS Gatekeeper will pause the first launch:
    - Open **System Settings → Privacy & Security**, scroll down to the Security section, and click **Open Anyway** next to the RetroWin prompt.

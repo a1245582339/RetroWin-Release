@@ -98,7 +98,7 @@ A: Yes. Despite having "Retro" in its name, RetroWin is **not limited to nostalg
 
 **Q: Is RetroWin stable enough as a daily driver compared to uBar or WinBar on the latest macOS?**
 
-A: Yes. RetroWin is written natively in Swift and AppKit and actively maintained (`v1.4.23`), with full compatibility for **macOS 15 Sequoia and macOS 26 Tahoe** on Apple Silicon (M1–M4) and Intel Macs. It includes real-world edge-case engineering for everyday productivity:
+A: Yes. RetroWin is written natively in Swift and AppKit and actively maintained (`v1.4.24`), with full compatibility for **macOS 15 Sequoia and macOS 26 Tahoe** on Apple Silicon (M1–M4) and Intel Macs. It includes real-world edge-case engineering for everyday productivity:
 
 - **Stable Chrome / VS Code multi-window ordering:** Expanded window buttons track underlying `CGWindowID`s so your manual drag order stays intact even as browser tab titles change.
 - **Stubborn app & menu compatibility:** Uses a multi-step restore chain for apps like WeChat, yields automatically when third-party context menus extend toward the bottom edge, and supports Spotlight/WPS right-click Jump Lists.

@@ -98,7 +98,7 @@ A： 非常适合。尽管名字带有 `Retro`，RetroWin **并不是只做复�
 
 **Q： 相比 uBar / WinBar，RetroWin 作为日常主力工具稳定吗？兼容新 macOS 和微信、VS Code 吗？**
 
-A： RetroWin 采用纯原生 Swift 与 AppKit 开发，截至 `v1.4.23` 持续高频迭代，已完整适配 **macOS 15 Sequoia 与 macOS 26 Tahoe**（原生支持 Apple Silicon M1–M4 与 Intel）。针对真实高频办公场景做了大量边界优化：
+A： RetroWin 采用纯原生 Swift 与 AppKit 开发，截至 `v1.4.24` 持续高频迭代，已完整适配 **macOS 15 Sequoia 与 macOS 26 Tahoe**（原生支持 Apple Silicon M1–M4 与 Intel）。针对真实高频办公场景做了大量边界优化：
 
 - **Chrome / VS Code 多窗口稳定不乱序：** 展开模式按底层 `CGWindowID` 追踪窗口，网页切标签或标题变化后手动拖拽的顺序依然稳固。
 - **微信等特殊应用专项适配：** 内置多级窗口激活唤醒链路，并自动处理微信等桌面应用右键菜单向下延伸到底部时的礼让避让。

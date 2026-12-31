@@ -15,7 +15,7 @@ description: 下载 RetroWin DMG 安装包，在 macOS 15 Sequoia 或 macOS 26 T
 ## 第一步：下载并安装 DMG
 
 1. 前往官方 [RetroWin GitHub Releases 页面](https://github.com/a1245582339/RetroWin-Release/releases)。
-2. 下载最新版本的 `RetroWin-<版本号>.dmg` 文件（当前最新版为 `v1.4.23`）。
+2. 下载最新版本的 `RetroWin-<版本号>.dmg` 文件（当前最新版为 `v1.4.24`）。
 3. 双击打开 `.dmg`，将 **RetroWin** 拖入 **「应用程序」（Applications）** 文件夹。
 4. 首次打开时，由于未走 Mac App Store 分发，macOS Gatekeeper 会弹出安全提示：
    - 前往 **系统设置 → 隐私与安全性**，滑到底部安全性区域，在 RetroWin 提示旁点击 **仍要打开**。

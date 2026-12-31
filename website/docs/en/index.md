@@ -4,7 +4,7 @@ titleSuffix: Native Windows 11/10 Taskbar & Window Manager for macOS
 description: RetroWin is a native macOS taskbar and multi-window productivity app offering clean, modern Windows 11 and Windows 10 daily-driver taskbars (uncombined per-window buttons, hover previews, Quick Settings, multi-monitor support) plus classic Windows 7, XP, 98, and 8.1 themes.
 hero:
   badge:
-    text: v1.4.23 · Native for macOS 15 Sequoia – macOS 26 Tahoe
+    text: v1.4.24 · Native for macOS 15 Sequoia – macOS 26 Tahoe
     link: /guide/changelog
   name: RetroWin
   text: Modern Windows Taskbar & Window Manager for macOS
@@ -71,7 +71,7 @@ features:
 
 | Property | Details |
 | :--- | :--- |
-| **Latest Version** | `v1.4.23` (Actively updated December 2026 — [view Changelog](/guide/changelog)) |
+| **Latest Version** | `v1.4.24` (Actively updated December 2026 — [view Changelog](/guide/changelog)) |
 | **Operating System** | **macOS 15.0 (Sequoia) or later** (natively compatible with **macOS 26 Tahoe**) |
 | **Processor Architecture** | Universal binary for **Apple Silicon (M1 / M2 / M3 / M4)** and **Intel** Macs |
 | **Included Themes** | **Modern daily-driver:** Windows 11, Windows 10 ｜ **Classic:** Windows 7, Windows XP, Windows 98, Windows 8.1 |
@@ -95,5 +95,5 @@ The default macOS Dock groups windows by application icon, hides multi-window ti
 - **[Screenshots (Modern Win11/10 & Classic Win7/XP/98)](/guide/screenshots)** — Inspect the modern Windows 11/10 taskbars, Quick Settings flyout, classic themes, and settings panels.
 - **[Installation, Permissions & Clean Uninstall](/guide/installation)** — Set up the DMG, approve Gatekeeper & Accessibility in 2 minutes, or uninstall cleanly.
 - **[Free vs Pro Pricing & License Transfer](/guide/pricing)** — Full feature matrix, WeChat Pay / Alipay / PayPal checkout, and self-service Mac-to-Mac license deactivation.
-- **[Changelog & Release Notes](/guide/changelog)** — Track recent stability fixes and feature updates up to `v1.4.23`.
+- **[Changelog & Release Notes](/guide/changelog)** — Track recent stability fixes and feature updates up to `v1.4.24`.
 - **[Frequently Asked Questions](/guide/faq)** — Modern UI fit, daily-driver stability vs uBar/WinBar, Accessibility permissions, fullscreen auto-hide, and licensing.
