@@ -13,5 +13,4 @@ description: RetroWin 官方中文文档：对比 macOS 上的 Windows 风格任
 - **[购买许可证与换机解绑](/zh/guide/pricing)** — 免费版与 Pro 版（¥8.8 一次性买断）对比、离线验签与换电脑自助迁移
 - **[版本更新日志（Changelog）](/zh/guide/changelog)** — 查看 `v1.4.24` 及近期版本的新增特性与修复记录
 - **[常见问题（FAQ）](/zh/guide/faq)** — Gatekeeper 拦截、全屏自动隐藏、多显示器任务栏与升级权限解答
-- **[Windows 经典原版壁纸](/zh/guide/wallpapers)** — 免费下载 Win98 白云、XP Bliss 蓝天绿草、Win7 Aero、Win10/11 原版壁纸
 - **[联系我们](/zh/guide/contact)** — 邮箱、GitHub Issues 与客服微信支持

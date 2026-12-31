@@ -36,11 +36,6 @@
   },
   {
     "type": "file",
-    "name": "wallpapers",
-    "label": "经典壁纸"
-  },
-  {
-    "type": "file",
     "name": "contact",
     "label": "联系我们"
   },

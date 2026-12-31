@@ -51,8 +51,6 @@ const EN_PAGE_KEYWORDS: Record<string, string> = {
     'macOS Windows taskbar comparison, RetroWin vs uBar, RetroWin vs WinBar, RetroWin vs macOS Dock, RetroWin vs Taskbar macOS, RetroWin vs Winstripe, OpenTaskbar alternative, Mac Dock replacement',
   '/guide/screenshots':
     'RetroWin screenshots, Windows 11 centered taskbar macOS, Windows 10 search taskbar Mac, Windows 7 Aero taskbar macOS, Windows XP Start menu on Mac, Windows 98 taskbar on Mac',
-  '/guide/wallpapers':
-    'Windows 11 Bloom wallpaper, Windows 10 wallpaper, Windows 7 Aero wallpaper, Windows XP Bliss wallpaper, Windows 98 Clouds wallpaper, Windows wallpapers for Mac',
   '/guide/installation':
     'download RetroWin DMG, install RetroWin macOS 15 Sequoia, macOS Tahoe taskbar, Gatekeeper Open Anyway, macOS Accessibility permission taskbar, uninstall RetroWin',
   '/guide/pricing':
@@ -79,8 +77,6 @@ const ZH_PAGE_KEYWORDS: Record<string, string> = {
     'macOS Windows 风格任务栏对比, RetroWin 对比 uBar, RetroWin 对比 WinBar, RetroWin 对比原生 Dock, Taskbar macOS 对比, Winstripe 对比, Windows 转 Mac 必装工具, Mac 多窗口平铺切换',
   '/zh/guide/screenshots':
     'RetroWin 截图, Windows 11 居中任务栏与快捷设置, Windows 10 搜索任务栏 Mac, Windows 7 任务栏 macOS, Windows XP 双栏开始菜单 Mac, Windows 98 任务栏 Mac',
-  '/zh/guide/wallpapers':
-    'Windows 11 Bloom 壁纸, Windows 10 壁纸, Windows 7 默认壁纸, Windows XP Bliss 蓝天白云壁纸, Windows 98 白云壁纸, Windows 原版壁纸下载',
   '/zh/guide/installation':
     'RetroWin 下载, RetroWin DMG 安装, macOS 15 Sequoia 任务栏, macOS 26 Tahoe 兼容, Gatekeeper 已损坏仍要打开, macOS 辅助功能权限, RetroWin 卸载方法',
   '/zh/guide/pricing':
@@ -221,7 +217,6 @@ const BREADCRUMB_LABELS_EN: Record<string, string> = {
   '/guide/': 'Guide',
   '/guide/comparison': 'Comparison',
   '/guide/screenshots': 'Screenshots',
-  '/guide/wallpapers': 'Wallpapers',
   '/guide/installation': 'Installation',
   '/guide/pricing': 'Pricing',
   '/guide/changelog': 'Changelog',
@@ -236,7 +231,6 @@ const BREADCRUMB_LABELS_ZH: Record<string, string> = {
   '/zh/guide/': '指南',
   '/zh/guide/comparison': '功能与同类对比',
   '/zh/guide/screenshots': '截图展示',
-  '/zh/guide/wallpapers': '经典壁纸',
   '/zh/guide/installation': '安装指南',
   '/zh/guide/pricing': '购买许可证',
   '/zh/guide/changelog': '更新日志',

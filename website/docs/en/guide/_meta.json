@@ -36,11 +36,6 @@
   },
   {
     "type": "file",
-    "name": "wallpapers",
-    "label": "Classic Wallpapers"
-  },
-  {
-    "type": "file",
     "name": "contact",
     "label": "Contact"
   },

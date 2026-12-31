@@ -203,24 +203,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://retrowin.de5.net/guide/faq" />
   </url>
   <url>
-    <loc>https://retrowin.de5.net/guide/wallpapers</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://retrowin.de5.net/guide/wallpapers" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://retrowin.de5.net/zh/guide/wallpapers" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://retrowin.de5.net/guide/wallpapers" />
-  </url>
-  <url>
-    <loc>https://retrowin.de5.net/zh/guide/wallpapers</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://retrowin.de5.net/guide/wallpapers" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://retrowin.de5.net/zh/guide/wallpapers" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://retrowin.de5.net/guide/wallpapers" />
-  </url>
-  <url>
     <loc>https://retrowin.de5.net/guide/contact</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>

@@ -117,14 +117,6 @@ const ROUTE_PAIRS = [
     priority: '0.8',
   },
   {
-    enPath: '/guide/wallpapers',
-    zhPath: '/zh/guide/wallpapers',
-    enSource: 'website/docs/en/guide/wallpapers.md',
-    zhSource: 'website/docs/zh/guide/wallpapers.md',
-    changefreq: 'monthly',
-    priority: '0.6',
-  },
-  {
     enPath: '/guide/contact',
     zhPath: '/zh/guide/contact',
     enSource: 'website/docs/en/guide/contact.md',
