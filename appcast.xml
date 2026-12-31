@@ -6,10 +6,10 @@
         <description>Most recent changes with links to updates.</description>
         <language>en</language>
         <item>
-            <title>Version 1.4.23</title>
-            <sparkle:version>1.4.23</sparkle:version>
-            <sparkle:shortVersionString>1.4.23</sparkle:shortVersionString>
-            <pubDate>Wed, 16 Dec 2026 07:20:08 +0000</pubDate>
+            <title>Version 1.4.24</title>
+            <sparkle:version>1.4.24</sparkle:version>
+            <sparkle:shortVersionString>1.4.24</sparkle:shortVersionString>
+            <pubDate>Thu, 31 Dec 2026 00:48:24 +0000</pubDate>
             <description><![CDATA[
 <style>
 body { font-family: -apple-system, BlinkMacSystemFont, sans-serif; font-size: 13px; padding: 8px; }
@@ -19,19 +19,19 @@ body { font-family: -apple-system, BlinkMacSystemFont, sans-serif; font-size: 13
 .steps { padding-left: 18px; }
 .steps li { margin: 3px 0; }
 </style>
-<p><b>v1.4.23</b></p>
+<p><b>v1.4.24</b></p>
 <ul>
-  <li>Fix stale multi-row hover highlights when scrolling Start menu and search lists with a stationary mouse pointer across all themes.</li>
-  <li>Include Finder in the All Apps list and Start menu search results.</li>
+  <li>Filter out auxiliary child overlays, scrims, and non-standard layer-0 panels (such as Gemini top overlays, Android Emulator side toolbars, and Chrome GPU helpers) from taskbar hover window previews.</li>
+  <li>Resolve preview titles from Accessibility metadata when system window names are empty, and match expanded/clicked/closed windows by CGWindowID first.</li>
 </ul>
 <div class="warning">
   <div class="warning-title">⚠️ Accessibility Permission</div>
   <p>Builds use a stable code signature. If merge-windows / title display stop working after this update: System Settings → Privacy &amp; Security → Accessibility → select RetroWin → <b>−</b>, relaunch, and Allow again. Later updates with the same signature should keep the grant.</p>
 </div>
 ]]></description>
-            <enclosure url="https://github.com/a1245582339/RetroWin-Release/releases/download/v1.4.23/RetroWin-1.4.23.zip"
-                       sparkle:edSignature="CrDIaSOP+9F1wkkkOMI+mwHFAlrj9Xhv/fpCdRSvAcNGFGnrXRAiIbPMQtNSamd48Tv1vWax7ABo79ex1ga9Dw=="
-                       length="11847288"
+            <enclosure url="https://github.com/a1245582339/RetroWin-Release/releases/download/v1.4.24/RetroWin-1.4.24.zip"
+                       sparkle:edSignature="7KDjZF6uRCMFaE6E22UlSKat4MihyKklIDA4ws1pzwDEbl5PRBw9MwJh9JRkn/mxlVMjI7ACL6MQvFHoeoLnDw=="
+                       length="11891127"
                        type="application/octet-stream"/>
         </item>
     </channel>
