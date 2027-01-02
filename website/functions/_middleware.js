@@ -65,6 +65,24 @@ export async function onRequest(context) {
     });
   }
 
+  if (
+    pathname === '/guide/wallpapers' ||
+    pathname.startsWith('/guide/wallpapers.') ||
+    pathname === '/zh/guide/wallpapers' ||
+    pathname.startsWith('/zh/guide/wallpapers.') ||
+    pathname === '/en/guide/wallpapers' ||
+    pathname.startsWith('/en/guide/wallpapers.')
+  ) {
+    return new Response('410 Gone', {
+      status: 410,
+      headers: {
+        'Content-Type': 'text/plain; charset=utf-8',
+        'X-Robots-Tag': 'noindex, nofollow',
+        'Cache-Control': 'no-store',
+      },
+    });
+  }
+
   if (request.method !== 'GET' && request.method !== 'HEAD') {
     return next();
   }
